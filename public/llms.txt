@@ -1,0 +1,16 @@
+# Andrej Cybovskij (Andrew Cybossky)
+
+> UX/UI Designer, Web Designer, and Frontend Developer based in Shannon, Ireland.
+
+## Highlights
+- Shipped 300+ live hospitality websites and booking engine interfaces.
+- Bridges UX/UI design, Figma prototyping, design systems, and React/TypeScript frontend development.
+- Technical engineering background paired with digital product and web design.
+
+## Featured Work
+- Choice Hotel Group: Multi-property hospitality web platform (5 hotels).
+- Adrift Hospitality Group: Full reservation and guest portal journey across 9 properties on Windsurfer.
+
+## Links
+- Portfolio: https://andrewskyboss.github.io/react-portfolio/
+- GitHub: https://github.com/andrewskyboss

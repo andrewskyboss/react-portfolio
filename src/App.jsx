@@ -26,16 +26,6 @@ function App() {
   return (
     <div className='site-container'>
       <ScrollAnimator />
-      {/* <header className='container-fluid fixed-top'>
-        <div className='header-row'>
-          <div className="header-logo">
-            <Link className="header-logo-link" to="/" title="Andrew Cybossky | CV">
-              Andrew Cybossky
-            </Link>
-          </div>
-          <NavBar />
-        </div>
-      </header> */}
       <Header />
 
       <main className='main-content'>
