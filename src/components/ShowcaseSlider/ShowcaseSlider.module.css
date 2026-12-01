@@ -1,0 +1,290 @@
+.showcaseSection {
+  position: relative;
+  width: 100%;
+  padding: 1rem 0;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hasBgImage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--showcase-overlay, rgba(0, 0, 0, 0.45));
+  z-index: 0;
+}
+
+.svgBackdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svgBackdrop svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.innerContainer {
+  position: relative;
+  z-index: 1;
+  max-width: var(--container-max-width);
+}
+
+.sliderControlsWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  margin-left: calc(var(--showcase-gap, 1.25rem) * -0.5);
+  margin-right: calc(var(--showcase-gap, 1.25rem) * -0.5);
+  transition: transform 0.8s cubic-bezier(0.22, 0.99, 0.25, 1);
+  will-change: transform;
+}
+
+.staticTrack {
+  justify-content: center;
+}
+
+.slideSlot {
+  flex: 0 0 calc(100% / var(--visible-count, 4));
+  max-width: calc(100% / var(--visible-count, 4));
+  padding-left: calc(var(--showcase-gap, 1.25rem) * 0.5);
+  padding-right: calc(var(--showcase-gap, 1.25rem) * 0.5);
+  box-sizing: border-box;
+}
+
+.cardLink {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+  box-shadow: var(--box-shadow-block);
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  border-radius: var(--border-radius-container);
+  overflow: hidden;
+  background-color: var(--color-bkg-02);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.logoCard {
+  background-color: var(--color-white);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.mediaBox {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--card-aspect, 16 / 10);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Logos fit cleanly inside card padding without cropping */
+.logoMedia {
+  object-fit: contain;
+  padding: 1.25rem;
+}
+
+.zoomEnabled:hover .media,
+.cardLink:focus-visible .zoomEnabled .media {
+  transform: scale(1.08);
+}
+
+/* Persistent title over image/logo */
+.titleOverlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5rem 1rem 0.85rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
+  color: var(--color-white);
+  z-index: 2;
+  /* transition: opacity 0.25s ease; */
+  transition: var(--transition-default);
+}
+
+.cardTitle {
+    margin: 0;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--color-white);
+}
+
+/* Hover reveal overlay for description & extra text */
+.hoverOverlay {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    padding: 1.25rem;
+    background: var(--color-gradient-black);
+    color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.4rem;
+    opacity: 0;
+    transform: translateY(8px);
+    transition:
+    opacity 0.28s ease,
+    transform 0.28s ease;
+    /* transition: var(--transition-default); */
+}
+
+.card:hover .hoverOverlay,
+.cardLink:focus-visible .hoverOverlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hide bottom title pill while full hover overlay is open so text doesn't double up */
+.card:hover .titleOverlay,
+.cardLink:focus-visible .titleOverlay {
+    opacity: 0;
+}
+
+.hoverTitle {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 400;
+}
+
+.hoverDescription {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    opacity: 0.99;
+    text-align: left;
+}
+
+.hoverExtra {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.85;
+}
+
+/* Navigation Arrows */
+.arrowBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--border-radius-button);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: #ffffff;
+  color: #111111;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+  font-size: 1.5rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.arrowBtn:hover:not(:disabled) {
+  transform: translateY(-50%) scale(1.06);
+}
+
+.arrowBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.arrowPrev {
+  left: -14px;
+}
+
+.arrowNext {
+  right: -14px;
+}
+
+/* Pagination Dots */
+.dotsRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background-color: rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.dotActive {
+  background-color: currentColor;
+  transform: scale(1.25);
+}
+
+@media (min-width: 991px) {
+  .showcaseSection[style*="--visible-count: 5"] {
+    --showcase-gap: 0.9rem;
+  }
+
+  .showcaseSection[style*="--visible-count: 5"] .cardTitle {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .arrowPrev {
+    left: 6px;
+  }
+
+  .arrowNext {
+    right: 6px;
+  }
+
+  .arrowBtn {
+    width: 34px;
+    height: 34px;
+    font-size: 1.3rem;
+  }
+}

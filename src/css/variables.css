@@ -1,0 +1,87 @@
+
+:root {
+	--color-brand-1: #F03A47;
+	--color-brand-2: #E9724C;
+	--color-brand-3: #2D325A;
+	--color-brand-4: #F1F1F1;
+	--color-brand-5: #091819;
+	--color-brand-6: #0A0E29;
+	--color-black: #000000;
+	--color-white: #ffffff;
+
+	--color-bkg-01:#ECEEF8;
+	--color-bkg-02:#FEECEE;
+	--color-bkg-03:#FEF0EC;
+	--color-bkg-04:#EAF3F3;
+	--color-bkg-05:#E8EBF4;
+
+
+	--color-gradient-white:rgba(241, 241, 241, 0.6);
+	--color-gradient-white-08:rgba(241, 241, 241, 0.8);
+	--color-gradient-black:rgba(0, 0, 0, 0.6);
+	--color-gradient-black-15:rgb(0 0 0 / 15%);
+	--color-gradient-black-20:rgb(0 0 0 / 20%);
+	--color-gradient-black-modal:rgba(0, 0, 0, 0.6);
+
+	--size-heading:50px;
+	--size-title:40px;
+	--size-subtitle:30px;
+	--size-body:16px;
+
+	--border-radius-default: 0px;
+	--border-radius-button: 2px;
+	--border-radius-container: 12px;
+
+	--border-brand-1: 1px solid var(--color-brand-1);
+	--border-brand-2: 1px solid var(--color-brand-2);
+	--border-brand-3: 1px solid var(--color-brand-3);
+	--border-grey: 1px solid var(--color-bkg-01);
+	--border-white: 1px solid var(--color-white);
+	--border-black: 1px solid var(--color-black);
+
+	--animation-bkg: 20s linear infinite hero-bkg-cycle!important;
+	--animation-delay-bkg: var(--bg-cycle-delay,0s)!important;
+
+	--animation-bkg-slider: 20s linear infinite slider-bkg-cycle!important;
+	--animation-delay-bkg-slider: var(--bg-cycle-delay,0s)!important;
+
+	--box-shadow-pre-hover-brand-1: inset 0px 0px 0 0 var(--color-brand-1);
+	--box-shadow-hover-brand-1: inset 0px -200px 0 0 var(--color-brand-1);
+	--box-shadow-pre-hover-brand-3: inset 0px 0px 0 0 var(--color-brand-3);
+	--box-shadow-hover-brand-3: inset 0px -200px 0 0 var(--color-brand-3);
+
+	--box-shadow-header: 0px 6px 12px 2px var(--color-gradient-black-15);
+	--box-shadow-block: 1px 1px 10px var(--color-gradient-black-15);
+
+	--box-shadow-main: 4px 10px 21px -10px var(--color-black);
+	--box-shadow-bkg: 1px 1px 25px -15px var(--color-black);
+	--box-shadow-header: 4px 10px 21px -21px var(--color-black);
+	--box-shadow--container: 0 4px 20px rgba(0, 0, 0, 0.05);
+
+	--container-max-width: 1280px;
+
+	--transition-default: all 0.8s ease;
+
+	--font-body: "Inter", sans-serif;
+	--font-title: "Instrument Serif", serif;
+	--font-menu: "Geist", sans-serif;
+}
+
+@media screen and (max-width: 1199px) {
+  :root {
+		--size-heading: 40px;
+		--size-title: 30px;
+		--size-subtitle: 25px;
+		--size-body: 16px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  :root {
+		--size-heading: 35px;
+		--size-title: 25px;
+		--size-subtitle: 22px;
+		--size-body: 16px;
+  }
+}
+

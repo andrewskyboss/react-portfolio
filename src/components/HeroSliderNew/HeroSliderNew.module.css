@@ -1,0 +1,142 @@
+.heroImageSlider {
+  position: relative;
+  overflow: hidden;
+  height: 70vh;
+  border-radius: var(--border-radius-container);
+  box-shadow: var(--box-shadow--container);
+  max-width: var(--container-max-width);
+}
+
+.heroImageSliderImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.heroImageSliderImage img {
+  border-radius: var(--border-radius-container);
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.heroImageSliderContent {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+  top: 25%;
+  width: 60%;
+  left: 20%;
+  border-radius: var(--border-radius-container);
+  background-color: var(--color-gradient-white-08, rgba(255, 255, 255, 0.8));
+}
+
+.imageTitle {
+  font-size: var(--size-title, 1.5rem);
+}
+
+.imageSubtitle {
+  font-size: var(--size-subtitle, 1rem);
+}
+
+.heroBtnContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Next & previous buttons */
+:global(#prev),
+:global(#next),
+.prevBtn,
+.nextBtn {
+  position: absolute;
+  top: 43%;
+  cursor: pointer;
+  padding: 16px;
+  color: var(--color-brand-1);
+  font-weight: bold;
+  font-size: 1rem;
+  background-color: var(--color-gradient-white, #fff);
+  transition: var(--transition-default, all 0.3s ease);
+  border-radius: var(--border-radius-button);
+  user-select: none;
+  z-index: 10;
+  border: none;
+}
+
+.prevBtn {
+  left: 0;
+}
+
+.nextBtn {
+  right: 0;
+}
+
+.prevBtn:hover, 
+.nextBtn:hover {
+  color: var(--color-white, #fff);
+} 
+
+.dots {
+  position: absolute;
+  text-align: center;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.dot {
+  display: inline-block;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  cursor: pointer;
+  background-color: var(--color-brand-1, #ccc);
+  border-radius: var(--border-radius-button, 50%);
+  transition: var(--transition-default, all 0.3s ease);
+}
+
+.active {
+  background-color: var(--color-brand-3, #007bff);
+}
+
+.dot:hover {
+  background-color: var(--color-brand-2, #66b0ff);
+}
+
+.fade {
+  opacity: 1;
+  animation-name: fadeAnim;
+  animation-duration: 1.5s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fadeAnim {
+  from { opacity: .4; }
+  to { opacity: 1; }
+}
+
+@keyframes slideFromRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slideFromRight {
+  animation: slideFromRight 0.5s ease-in-out forwards;
+}

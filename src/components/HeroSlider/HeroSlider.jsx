@@ -1,0 +1,111 @@
+
+import { slidesData } from '../../data/slidesData';
+import { useState, useEffect, useRef, useCallback } from 'react';
+import styles from './HeroSlider.module.css';
+
+
+
+const AUTO_PLAY_DELAY = 4500;
+
+function HeroSlider() {
+    const [slideIndex, setSlideIndex] = useState(0);
+    const slideIntervalRef = useRef(null);
+
+    const showSlide = useCallback((n) => {
+        let newIndex = n;
+        if (n >= slidesData.length) {
+            newIndex = 0;
+        } else if (n < 0) {
+            newIndex = slidesData.length - 1;
+        }
+        setSlideIndex(newIndex);
+    }, []);
+
+    // 1. Declare stopAutoSlide FIRST so startAutoSlide can safely access it
+    const stopAutoSlide = () => {
+        if (slideIntervalRef.current) {
+            clearInterval(slideIntervalRef.current);
+        }
+    };
+
+    const startAutoSlide = useCallback(() => {
+        stopAutoSlide();
+        slideIntervalRef.current = setInterval(() => {
+            setSlideIndex((prevIndex) => (prevIndex + 1) % slidesData.length);
+        }, AUTO_PLAY_DELAY);
+    }, []);
+
+    const handleManualSlide = (targetIndex) => {
+        showSlide(targetIndex);
+        startAutoSlide();
+    };
+
+    useEffect(() => {
+        startAutoSlide();
+        return () => stopAutoSlide();
+    }, [startAutoSlide]);
+
+    return (
+        <div
+            className={`container ${styles.heroImageSlider}`}
+            onMouseEnter={stopAutoSlide}
+            onMouseLeave={startAutoSlide}
+        >
+            {slidesData.map((slide, index) => (
+                <div
+                    key={index}
+                    className={`${styles.heroImageSliderImage} ${styles.fade}`}
+                    style={{ display: index === slideIndex ? 'block' : 'none' }}
+                >
+                    <img src={slide.image} alt={slide.alt} loading="lazy" />
+                    <div className={styles.heroImageSliderContent}>
+                        <h2 className={styles.imageTitle}>{slide.title}</h2>
+                        <h2 className={styles.imageSubtitle}>{slide.subtitle}</h2>
+                        <a
+                            className="button btn btn-primary"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title={slide.linkTitle}
+                            href={slide.url}
+                        >
+                            Visit website
+                        </a>
+                    </div>
+                </div>
+            ))}
+
+            <button
+                id="prev"
+                className={`button btn btn-primary ${styles.prevBtn}`}
+                onClick={(e) => {
+                    e.preventDefault();
+                    handleManualSlide(slideIndex - 1);
+                }}
+            >
+                &#10094;
+            </button>
+
+            <button
+                id="next"
+                className={`button btn btn-primary ${styles.nextBtn}`}
+                onClick={(e) => {
+                    e.preventDefault();
+                    handleManualSlide(slideIndex + 1);
+                }}
+            >
+                &#10095;
+            </button>
+
+            <div className={styles.dots}>
+                {slidesData.map((_, index) => (
+                    <span
+                        key={index}
+                        className={`${styles.dot} ${index === slideIndex ? styles.active : ''}`}
+                        onClick={() => handleManualSlide(index)}
+                    />
+                ))}
+            </div>
+        </div>
+    );
+}
+export default HeroSlider

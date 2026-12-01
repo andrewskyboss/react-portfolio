@@ -1,0 +1,19 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+// import { BrowserRouter } from 'react-router-dom'
+import { HashRouter } from 'react-router-dom'
+import './css/index.css'
+import './css/variables.css'
+import App from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    {/* <BrowserRouter>
+      <App />
+    </BrowserRouter> */}
+    <HashRouter>
+      <App />
+    </HashRouter>
+
+  </StrictMode>,
+)

@@ -1,0 +1,136 @@
+:global(.col-12.accordionComponentRow) {
+    max-width: var(--container-max-width);
+}
+
+.accordionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.accordionItem {
+  background-color: var(--color-white);
+  border-radius: var(--border-radius-container);
+  box-shadow: var(--box-shadow--container);
+  overflow: hidden;
+  transition: var(--transition-default);
+}
+.accordionItem:global(.item-one) {
+    /* background-color: var(--color-bkg-01); */
+    animation: var(--animation-bkg-slider);
+    animation-delay: var(--animation-delay-bkg-slider);
+}
+.accordionItem:global(.item-two) {
+    /* background-color: var(--color-bkg-04); */
+    animation: var(--animation-bkg);
+    animation-delay: var(--animation-delay-bkg);
+}
+
+.accordionItem:hover {
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  transition: var(--transition-default);
+}
+
+.accordionTrigger {
+  padding: 1.5rem 2rem;
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+  transition: var(--transition-default);
+}
+
+.accordionTrigger:hover {
+  /* background-color: rgba(0, 0, 0, 0.015); */
+  background-color: var(--color-bkg-02);
+}
+
+.accordionHeaderContent {
+  width: 100%;
+}
+
+.mainTitle {
+  font-size: calc(var(--size-title) - 5px);
+  font-weight: 300;
+  margin: 0;
+  color: var(--color-brand-3);
+}
+
+.subDescription {
+  font-size: var(--size-body);
+  color: var(--color-brand-5);
+  margin: 0.25rem 0 0 0;
+}
+
+/* Collapsible Panel */
+.accordionPanel {
+  max-height: 0;
+  overflow: hidden;
+  /* transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease; */
+  transition: var(--transition-default);
+  padding: 0 2rem;
+  color: var(--color-brand-6);
+  background-color: var(--color-white);
+  border-top: 1px solid transparent;
+}
+
+.accordionPanel.open {
+  max-height: 2000px;
+  padding: 1.5rem 2rem 2rem 2rem;
+  border-top-color: rgba(0, 0, 0, 0.06);
+}
+
+.panelHeading {
+  font-size: calc(var(--size-subtitle) - 5px);
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin: 1rem 0;
+}
+
+.bulletList {
+  margin-bottom: 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.bulletList li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.imageWrapper {
+  margin: 1rem 0;
+  border-radius: var(--border-radius-container);
+  overflow: hidden;
+}
+
+.panelImage {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Multiple Buttons Layout */
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.defaultLink {
+  color: var(--color-brand-1);
+  text-decoration: none;
+  font-weight: 400;
+  transition: var(--transition-default);
+}
+
+.defaultLink:hover {
+  text-decoration: underline;
+  color: var(--color-brand-2);
+}

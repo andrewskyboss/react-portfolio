@@ -1,0 +1,90 @@
+.textBlockWrapper {
+  display: flex;
+  align-items: flex-start;
+  max-width: var(--container-max-width);
+}
+
+.columnPrimary,
+.columnSecondary {
+  display: flex;
+  flex-direction: column;
+}
+
+.titleContentInner {
+  width: 100%;
+}
+
+.mainTitle {
+  font-size: var(--size-title);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-brand-3);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: calc(var(--size-subtitle));
+  font-family: var(--font-title);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-black);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.bodyContentInner {
+  width: 100%;
+}
+:global(.main-content-text-home) {
+    padding: 30px 30px 30px 0;
+}
+
+.descriptionText {
+  font-size: var(--size-body);
+  line-height: 1.7;
+  color: var(--color-black);
+  margin-bottom: 1.5rem;
+}
+
+.bulletList {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.bulletList li {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+  color: var(--color-black);
+}
+
+.imageWrapper {
+  margin: 1.5rem 0;
+  border-radius: var(--border-radius-container);
+  overflow: hidden;
+}
+
+.blockImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+/* Global class hooks to seamlessly connect with your existing stylesheet */
+:global(.text-block) {
+  position: relative;
+}
+
+:global(.image-bkg) {
+  /* Inherits or overrides your global .image-bkg rules */
+  color: var(--color-black);
+}

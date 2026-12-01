@@ -1,0 +1,79 @@
+.headerLogo {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  padding: 10px;
+}
+
+.logoLink {
+  display: inline-flex;
+  align-items: baseline;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 400;
+  /* font-size: 1.5rem; */
+  font-size: var(--size-title);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  user-select: none;
+  font-family: var(--font-title);
+  transition: var(--transition-default);
+}
+
+.wordGroup {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.initial {
+  display: inline-block;
+}
+
+/* Collapses width smoothly when not hovered */
+.restWrapper {
+  display: inline-flex;
+  overflow: hidden;
+  max-width: 0;
+  transition: max-width 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.logoLink:hover .restWrapper,
+.logoLink:focus-visible .restWrapper {
+  gap: 2px;
+  max-width: 14ch; /* Generous room for remaining letters */
+  transition: var(--transition-default);
+}
+
+/* Individual letter slide & fade with staggered enter/exit delays */
+.letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-8px);
+  transition:
+    opacity 0.25s ease var(--exit-delay, 0ms),
+    transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) var(--exit-delay, 0ms);
+}
+
+.logoLink:hover .letter,
+.logoLink:focus-visible .letter {
+  opacity: 1;
+  color: var(--color-brand-1);
+  transform: translateX(0);
+  transition:
+    opacity 0.28s ease var(--enter-delay, 0ms),
+    transform 0.32s cubic-bezier(0.25, 0.8, 0.25, 1) var(--enter-delay, 0ms);
+}
+
+/* Collapses the gap between "A" and "C" when idle; opens on hover */
+.wordSpacer {
+  display: inline-block;
+  overflow: hidden;
+  max-width: 0;
+  /* transition: max-width 0.35s ease; */
+  transition: var(--transition-default);
+}
+
+.logoLink:hover .wordSpacer,
+.logoLink:focus-visible .wordSpacer {
+  max-width: 0.4em;
+}

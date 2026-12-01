@@ -1,0 +1,82 @@
+footer {
+	background-color: var(--color-brand-5);
+    position: fixed;
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+	padding-top: 30px;
+	padding-left: 0!important;
+	padding-right: 0!important;
+    height: 316px;
+}
+.social-links-container {
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+.social-links-container ul {
+	margin: 0;
+	padding: 0;
+}
+.social-links-container ul li {
+	margin-left: 20px;
+	margin-right: 20px!important;
+}
+.social-links-container ul li a {
+	color: var(--color-white);
+}
+.social-links-container ul li a:hover {
+	color: var(--color-brand-2);
+}
+.social-links-container ul li a:hover i {
+	transform: scale(1.2);
+	transition: var(--transition-default);
+}
+.social-links-container ul li a i {
+    font-size: 34px;
+    transform: scale(1);
+	transition: var(--transition-default);
+}
+
+.btn-outline-primary {
+	color: var(--color-brand-1);
+
+}
+.btn-outline-primary,
+.btn-outline-primary:hover {
+	background-color: transparent;
+}
+
+.footer-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	height: 100%;
+}
+.footer-menu-row {
+	padding-top: 20px;
+	border-top: 1px solid var(--color-brand-6);
+	margin-right: 5%;
+	margin-left: 5%;
+}
+.footer-menu {
+	display: inline-block;
+	text-align: center;
+}
+.footer-menu-row .footer-menu ul {
+	margin-bottom: 30px;
+}
+.footer-menu-row .footer-menu ul li {
+	margin-right: 0!important;
+}
+.footer-menu-row .footer-menu ul li a.menuitem-link {
+	padding: 20px;
+	color: #2D325A;
+	transition: var(--transition-default);
+}
+.footer-menu-row .footer-menu ul li a.menuitem-link:hover {
+	color: var(--color-brand-1)!important;
+	background-color: var(--color-brand-4);
+	transition: var(--transition-default);
+}

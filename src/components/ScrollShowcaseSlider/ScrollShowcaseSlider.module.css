@@ -1,0 +1,292 @@
+.hotelScrollSection {
+    position: relative;
+    overflow: hidden;
+    padding: 3rem 0;
+    width: 100%;
+    background-color: var(--color-brand-4);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hotelScrollSticky {
+    width: 100%;
+}
+
+.hotelScrollWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.hotelRow {
+    display: flex;
+    gap: 15px;
+    width: max-content;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+}
+
+.hotelTile {
+    position: relative;
+    width: 20vw;
+    min-width: 280px;
+    height: 35vh;
+    min-height: 220px;
+    border-radius: var(--border-radius-container);
+    overflow: hidden;
+    flex-shrink: 0;
+    cursor: pointer;
+    /* background-color: var(--color-brand-4); */
+    box-shadow: var(--box-shadow-block);
+    transition: var(--transition-default);
+}
+
+.hotelTile:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.hotelTile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: grayscale(1);
+    /* transition: filter 0.4s ease; */
+    transition: var(--transition-default);
+}
+
+.hotelTile:hover img {
+    filter: grayscale(0);
+    animation: flip-vertical-right 0.4s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+    transition: var(--transition-default);
+}
+
+.hotelTileOverlay {
+    position: absolute;
+    inset: 0;
+    /* background: var(--color-brand-4); */
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.99), rgba(245, 245, 245, 0.89));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    transition: var(--transition-default);
+}
+
+.hotelTileTitle {
+    font-size: calc(var(--size-body) + 6px);
+    font-weight: 300;
+    margin-bottom: 8px;
+    text-align: center;
+    color: var(--color-brand-5);
+    transition: var(--transition-default);
+}
+
+.hotelTileDesc {
+    font-size: 0;
+    opacity: 0;
+    text-align: center;
+    color: var(--color-brand-4);
+    transition: var(--transition-default);
+}
+
+.hotelTile:hover .hotelTileTitle {
+    color: var(--color-white);
+    transform: translateY(-20px);
+    transition: var(--transition-default);
+}
+
+.hotelTile:hover .hotelTileDesc {
+    font-size: var(--size-body);
+    opacity: 1;
+    transition: var(--transition-default);
+}
+
+.hotelTile:hover .hotelTileOverlay {
+    background: linear-gradient(to top, rgba(255,255,255, 0.05), rgba(24, 24, 24, 0.65));
+    transition: var(--transition-default);
+}
+
+.hotelMobileControls {
+    display: none;
+}
+
+/* -------------------------------------------------------------
+MODAL POP-UP PREVIEW STYLES
+------------------------------------------------------------- */
+.modalBackdrop {
+    position: fixed;
+    inset: 0;
+    background: var(--color-gradient-black-modal);
+    backdrop-filter: blur(8px);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    animation: fadeIn 0.3s ease forwards;
+}
+
+.modalContent {
+    position: relative;
+    /* background: var(--color-bkg-01); */
+    background: var(--color-white);
+    border-radius: var(--border-radius-container);
+    width: 100%;
+    max-width: 80vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 50px rgba(255, 255, 255, 0.2);
+    animation: scaleUp 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.modalCloseBtn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--color-brand-1);
+    color: #ffffff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--border-radius-button);
+    font-size: 1.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: var(--transition-default);
+}
+
+.modalCloseBtn:hover {
+    outline: none;
+    background-color: var(--color-brand-3);
+    transition: var(--transition-default);
+}
+
+.modalImageWrapper {
+    width: 100%;
+    /* height: 350px; */
+    height: 50vh;
+    overflow: hidden;
+}
+
+.modalImageWrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.modalBody {
+    padding: 2rem;
+    text-align: center;
+}
+
+.modalBody h2 {
+    font-size: var(--size-subtitle);
+    font-weight: 300;
+    margin-bottom: 0.75rem;
+    color: var(--color-brand-3);
+}
+
+.modalBody p {
+    font-size: var(--size-body);
+    line-height: 1.6;
+    color: var(--color-brand-6);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.modalButtonGroup {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes flip-vertical-right {
+    0% {
+        -webkit-transform: rotateY(0);
+        transform: rotateY(0);
+    }
+    100% {
+        -webkit-transform: rotateY(180deg);
+        transform: rotateY(180deg);
+    }
+}
+
+/* -------------------------------------------------------------
+MOBILE STYLES (under 991px)
+------------------------------------------------------------- */
+@media (max-width: 991px) {
+.hotelScrollWrapper {
+flex-direction: row;
+overflow-x: auto;
+scroll-snap-type: x mandatory;
+scroll-behavior: smooth;
+-webkit-overflow-scrolling: touch;
+gap: 1rem;
+padding: 1rem;
+scrollbar-width: none;
+}
+
+.hotelScrollWrapper::-webkit-scrollbar {
+display: none;
+}
+
+.hotelRow {
+display: contents;
+}
+
+.hotelTile {
+width: calc(100vw - 2rem);
+min-width: calc(100vw - 2rem);
+height: 50vh;
+min-height: 300px;
+scroll-snap-align: center;
+scroll-snap-stop: always;
+}
+
+.hotelMobileControls {
+position: absolute;
+top: 50%;
+left: 0;
+right: 0;
+transform: translateY(-50%);
+display: flex;
+justify-content: space-between;
+padding: 0 0.5rem;
+pointer-events: none;
+z-index: 10;
+}
+
+.hotelNavBtn {
+pointer-events: auto;
+width: 44px;
+height: 44px;
+border-radius: 50%;
+background: rgba(0, 0, 0, 0.65);
+color: #ffffff;
+border: 1px solid rgba(255, 255, 255, 0.3);
+font-size: 1.25rem;
+display: flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+backdrop-filter: blur(4px);
+}
+}

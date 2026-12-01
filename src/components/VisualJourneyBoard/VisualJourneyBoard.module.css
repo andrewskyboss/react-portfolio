@@ -1,0 +1,731 @@
+.journeySection {
+  position: relative;
+  width: 100%;
+  padding: 4.5rem 0;
+  overflow: hidden;
+  background-size: 20%;
+  background-position: center;
+  background-repeat: repeat;
+}
+
+.hasBgImage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  /* background: var(--journey-overlay, rgba(15, 23, 42, 0.55)); */
+  z-index: 0;
+}
+
+.hasBgImage .sectionHeader {
+  color: var(--color-white);
+}
+
+.graphicBackdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graphicBackdrop svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.innerContainer {
+  position: relative;
+  z-index: 1;
+  padding-left: 0;
+  padding-right: 0;
+  max-width: var(--container-max-width);
+}
+
+.sectionHeader {
+  margin-bottom: 2rem;
+  /* max-width: var(--container-max-width); */
+  max-width: 90%;
+}
+
+.subheading {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.78;
+  margin-bottom: 0.45rem;
+  color: var(--color-brand-1);
+}
+
+.heading {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.8vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.18;
+  color: var(--color-brand-3);
+}
+
+/* =========================================================
+   CANVAS LAYOUT MODES (Desktop >= 992px)
+   ========================================================= */
+.stepsCanvas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  align-items: start;
+}
+
+/* 1. Editorial 12-Column Free-Flow Canvas */
+@media (min-width: 991px) {
+  .layoutEditorial {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 2.75rem;
+    row-gap: 4.25rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .layoutEditorial .stepItem {
+    grid-column: span var(--item-span, 6);
+    transform: translateY(var(--item-offset-y, 0px));
+  }
+
+  /* 2. Staggered Architectural Staircase */
+  .layoutStaggered {
+    grid-template-columns: repeat(var(--journey-cols, 2), minmax(0, 1fr));
+    column-gap: 3.5rem;
+    row-gap: 4.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .layoutStaggered .stepItem {
+    transform: translateY(var(--item-offset-y, 0px));
+  }
+
+  /* 3. Strict Uniform Grid */
+  .layoutGrid {
+    grid-template-columns: repeat(var(--journey-cols, 2), minmax(0, 1fr));
+    column-gap: 3rem;
+    row-gap: 3rem;
+  }
+
+  .layoutGrid .stepItem {
+    transform: translateY(var(--item-offset-y, 0px));
+  }
+}
+
+.stepItem {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s ease;
+}
+
+/* =========================================================
+   CARD VISUAL VARIANTS (No longer plain uniform boxes)
+   ========================================================= */
+.stepCard {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  border-radius: var(--border-radius-container);
+  font-family: inherit;
+  overflow: visible;
+}
+
+/* Variant A: Elevated Architectural Card */
+.variantElevated {
+  background-color: var(--color-bkg-01);
+  color: var(--color-brand-5);
+  /* border: 1px solid rgba(15, 23, 42, 0.08); */
+  border: var(--border-white);
+  padding: 0.9rem 0.9rem 1.35rem;
+  outline: none;
+  /* box-shadow: var(--box-shadow--container); */
+  box-shadow:  0 4px 20px -2px rgba(0, 0, 0, 0.28);
+}
+
+/* Variant B: Frameless Editorial Gallery Look */
+.variantFrameless {
+  background: transparent;
+  border: none;
+  padding: 0;
+  box-shadow: none;
+  color: inherit;
+}
+
+.hasBgImage .variantFrameless {
+  color: var(--color-white);
+}
+
+.variantFrameless .thumbFrame {
+  /* box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16); */
+  box-shadow: var(--box-shadow--container);
+}
+
+/* Variant C: Frosted Glass (Great over dark/photo backgrounds) */
+.variantGlass {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: var(--color-white);
+  padding: 0.9rem 0.9rem 1.35rem;
+  /* box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22); */
+  box-shadow: var(--box-shadow--container);
+}
+
+/* Variant D: Tinted Accent Surface */
+.variantAccent {
+  background-color: var(--color-bkg-02);
+  color: var(--color-brand-5);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  padding: 0.9rem 0.9rem 1.35rem;
+}
+
+/* Oversized Background Watermark Step Numeral */
+.watermarkNumber {
+  position: absolute;
+  color: var(--color-brand-1);
+  top: -2.35rem;
+  right: 1rem;
+  font-size: clamp(2.8rem, 4vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  opacity: 0.19;
+  pointer-events: none;
+  z-index: 3;
+  user-select: none;
+}
+
+/* Interactive Hover & Focus States */
+.interactiveCard {
+  cursor: pointer;
+  /* transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s ease,
+    border-color 0.32s ease; */
+    transition: var(--transition-default);
+}
+
+.interactiveCard:hover,
+.interactiveCard:focus-visible {
+  transform: translateY(-26px);
+  outline: none;
+  transition: var(--transition-default);
+}
+
+button:focus {
+  outline: none;
+}
+
+.variantElevated.interactiveCard:hover {
+  box-shadow: 0 22px 46px 4px rgba(15, 23, 42, 0.25);
+  /* border-color: rgba(15, 23, 42, 0.22); */
+  border-color: transparent;
+  transition: var(--transition-default);
+  outline-color: transparent;
+  outline: none;
+}
+
+.staticCard {
+  cursor: default;
+}
+
+/* Image Frame & Floating Pills */
+.thumbFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--thumb-aspect, 16 / 10);
+  border-radius: calc(var(--border-radius-container, 18px) - 6px);
+  overflow: hidden;
+  background-color: var(--color-bkg-01);
+}
+
+.thumbImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.interactiveCard:hover .thumbImage {
+  transform: scale(1.05);
+}
+
+.floatingTopBar {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  right: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.stepPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--border-radius-button);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  /* background-color: rgba(15, 23, 42, 0.78); */
+  background-color: var(--color-brand-2, --color-gradient-black);
+  /* backdrop-filter: blur(6px); */
+  color: var(--color-white);
+}
+
+.inspectPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.7rem;
+  border-radius: var(--border-radius-button);
+  font-size: 0.74rem;
+  font-weight: 700;
+  /* background-color: rgba(255, 255, 255, 0.92); */
+  background-color: var(--color-bkg-03);
+  color: var(--color-brand-5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  opacity: 1;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.interactiveCard:hover .inspectPill {
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+/* Caption Typography */
+.captionBlock {
+  padding: 1rem 0.35rem 0.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stepKicker {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  opacity: 0.62;
+  color: var(--color-brand-1);
+}
+
+.caption {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.48;
+  font-weight: 600;
+}
+
+/* =========================================================
+   CURVED FLOW CONNECTORS
+   ========================================================= */
+.connector {
+  position: absolute;
+  top: 44%;
+  right: -2.95rem;
+  transform: translateY(-50%);
+  width: 4.35rem;
+  height: 2.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: currentColor;
+  opacity: 0.95;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.hasBgImage .connector {
+  color: var(--color-brand-1);
+  opacity: 0.99;
+}
+
+.curvedArrowSvg {
+  width: 100%;
+  height: 100%;
+}
+
+/* On 2-item horizontal pairs, even-indexed (2nd, 4th) connectors curve downward to next row */
+@media (min-width: 768px) {
+  .oddItem .connector {
+    top: auto;
+    right: auto;
+    left: 48%;
+    bottom: -2.65rem;
+    transform: translateX(-50%) rotate(84deg);
+  }
+}
+
+/* =========================================================
+   TABLET BREAKPOINT (768px - 991px)
+   ========================================================= */
+@media (min-width: 768px) and (max-width: 991px) {
+  .stepsCanvas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.5rem;
+    row-gap: 3rem;
+  }
+
+  .oddItem {
+    transform: translateY(1.5rem);
+  }
+
+  .connector {
+    right: -2.1rem;
+  }
+}
+
+/* =========================================================
+   MOBILE BREAKPOINT (<= 767px)
+   ========================================================= */
+.mobileControls {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .journeySection {
+    padding: 3rem 0;
+  }
+
+  .watermarkNumber {
+    top: -1.1rem;
+    font-size: 2.4rem;
+  }
+
+  .mobileSlider {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 2.15rem;
+    padding-top: 1.25rem;
+    padding-bottom: 0.5rem;
+    scrollbar-width: none;
+  }
+
+  .mobileSlider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mobileSlider .stepItem {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+  }
+
+  .mobileSlider .connector {
+    top: 44%;
+    right: -1.95rem;
+    bottom: auto;
+    left: auto;
+    transform: translateY(-50%);
+  }
+
+  .mobileControls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+
+  .mobileArrowBtn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.16);
+    background-color: var(--color-white);
+    color: var(--color-brand-5);
+    font-size: 1.35rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .mobileArrowBtn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  .mobileDots {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .mobileDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    background-color: rgba(128, 128, 128, 0.4);
+    cursor: pointer;
+  }
+
+  .mobileDotActive {
+    background-color: currentColor;
+    transform: scale(1.25);
+  }
+
+  .mobileStack {
+    grid-template-columns: 1fr;
+    row-gap: 3rem;
+    padding-top: 1.25rem;
+  }
+
+  .mobileStack .connector {
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: -2.25rem;
+    transform: translateX(-50%) rotate(90deg);
+  }
+}
+
+/* =========================================================
+   MODAL / LIGHTBOX
+   ========================================================= */
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 9999;
+  background-color: rgba(10, 15, 28, 0.78);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  margin: 0;
+}
+
+.modalDialog {
+  position: relative;
+  width: 100%;
+  max-width: 860px;
+  max-height: calc(100dvh - 2.5rem);
+  margin: auto;
+  overflow-y: auto;
+  background-color: var(--color-white);
+  color: var(--color-brand-5);
+  border-radius: var(--border-radius-container, 16px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+
+.modalCloseBtn {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--border-radius-button);
+  border: none;
+  /* background-color: rgba(15, 23, 42, 0.75); */
+  background-color: var(--color-brand-1);
+  color: var(--color-white);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.modalCloseBtn:hover {
+  /* background-color: rgba(15, 23, 42, 0.95); */
+  background-color: var(--color-brand-3);
+  /* transform: scale(1.06); */
+  transition: var(--transition-default);
+}
+
+.modalMediaArea {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-gradient-black-modal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalImage {
+  width: 100%;
+  max-height: 55vh;
+  object-fit: contain;
+  display: block;
+}
+
+.modalImageCaption {
+  width: 100%;
+  margin: 0;
+  padding: 0.55rem 1.25rem;
+  font-size: 0.85rem;
+  /* color: rgba(255, 255, 255, 0.85); */
+  color: var(--color-black);
+  /* background-color: rgba(0, 0, 0, 0.55); */
+  background-color: var(--color-white);
+  text-align: center;
+  border-top: var(--border-grey);
+  border-bottom: var(--border-grey);
+}
+
+.carouselBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  /* background-color: rgba(255, 255, 255, 0.9); */
+  background-color: var(--color-bkg-03);
+  color: var(--color-brand-5);
+  font-size: 1.5rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.carouselPrev {
+  left: 0.85rem;
+}
+
+.carouselNext {
+  right: 0.85rem;
+}
+
+.carouselIndicators {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  transform: translate3d(-50%,-25px,0);
+  /* transform: translateX(-50%); */
+  display: flex;
+  gap: 0.45rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  /* background-color: rgba(0, 0, 0, 0.45); */
+  background-color: var(--color-brand-2);
+}
+
+.carouselDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background-color: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+}
+
+.carouselDotActive {
+  background-color: var(--color-brand-1);
+  transform: scale(1.2);
+}
+
+.modalBody {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.modalStepEyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-brand-1);
+}
+
+.modalTitle {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 400;
+}
+
+.modalDescription {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--color-brand-5);
+}
+
+.modalActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.modalActionBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--border-radius-button);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.modalActionBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btnPrimary {
+  background-color: transparent;
+  color: var(--color-brand-1);
+  border: var(--border-brand-1);
+  box-shadow: var(--box-shadow-pre-hover-brand-1);
+  transition: var(--transition-default);
+}
+
+.btnSecondary {
+  background-color: transparent;
+  color: var(--color-brand-3);
+  border: var(--border-brand-3);
+  box-shadow: var(--box-shadow-pre-hover-brand-3);
+  transition: var(--transition-default);
+}
+
+.btnOutline {
+  background-color: transparent;
+  color: var(--color-brand-2);
+  border: var(--border-brand-2);
+  box-shadow: var(--box-shadow-pre-hover-brand-1);
+  transition: var(--transition-default);
+}

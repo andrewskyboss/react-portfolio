@@ -1,0 +1,185 @@
+.marqueeSection {
+    width: 100%;
+    max-width: 100vw;
+    overflow: hidden;
+    padding: 0;
+    position: relative;
+}
+
+.marqueeTrack {
+    display: flex;
+    flex-wrap: nowrap; /* CRITICAL: Prevents tiles from stacking into multiple rows */
+    gap: 10px;
+    width: max-content;
+    min-height: 150px;
+    will-change: transform;
+}
+
+/* Alignment Options */
+.alignTop {
+    align-items: flex-start;
+}
+
+.alignCenter {
+    align-items: center;
+}
+
+.alignBottom {
+    align-items: flex-end;
+}
+
+/* Circular Infinite Animations */
+.animateLeft {
+    animation: scrollLeft var(--marquee-duration, 40s) linear infinite;
+}
+
+.animateRight {
+    animation: scrollRight var(--marquee-duration, 40s) linear infinite;
+}
+
+/* Pause smoothly in exact current position when hovering any tile */
+.marqueeTrack:has(.tile:hover) {
+    animation-play-state: paused;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    /* transform: translate3d(calc(-50% - 0.625rem), 0, 0); */
+    transform: translate3d(-25%, 0, 0);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    /* transform: translate3d(calc(-50% - 0.625rem), 0, 0); */
+    transform: translate3d(-25%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Individual Tile */
+.tile {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    border-radius: var(--border-radius-container);
+    background-color: var(--color-bkg-01);
+    box-shadow: var(--box-shadow-block);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: inherit;
+  /* transition:
+    width 0.35s cubic-bezier(0.25, 0.8, 0.25, 1),
+    height 0.35s cubic-bezier(0.25, 0.8, 0.25, 1),
+    box-shadow 0.35s ease; */
+    transition: var(--transition-default);
+}
+
+.tile:hover {
+    width: 240px;
+    height: 200px;
+    /* box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14); */
+    box-shadow: var(--box-shadow-block);
+}
+
+.tileMedia {
+    width: 100%;
+    height: 100%;
+    /* object-fit: contain; */
+    object-fit: cover;
+    padding: 3px;
+    border-radius: calc(var(--border-radius-container) + 1px);
+    display: block;
+    filter: grayscale(0.6);
+    /* transition: transform 0.35s ease, filter 0.35s ease; */
+    transition: var(--transition-default);
+}
+
+:global(.tile-cover-img) .tileMedia {
+    object-fit: cover;
+    padding: 10px;
+    transition: var(--transition-default);
+}
+
+.tile:hover .tileMedia {
+    transform: scale(1.0);
+    filter: grayscale(0);
+    transition: var(--transition-default);
+}
+
+/* Hover Text Overlay (Desktop / Laptop only: >= 1024px) */
+.tileOverlay {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  .tileOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(15, 15, 15, 0.5) 0%,
+      rgba(15, 15, 15, 0.2) 55%,
+      transparent 100%
+    );
+    color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    opacity: 0;
+    pointer-events: none;
+    /* transition: opacity 0.3s ease; */
+    transition: var(--transition-default);
+  }
+
+  .tile:hover .tileOverlay {
+    opacity: 1;
+  }
+
+  .tileTitle {
+    font-size: calc(var(--size-subtitle) - 5px);
+    font-weight: 400;
+    margin: 0 0 0.25rem 0;
+    color: var(--color-white);
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  .tileDescription {
+    font-size: var(--size-body);
+    margin: 0;
+    color: var(--color-white);
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-align: center;
+  }
+}
+
+/* Tablet & Mobile Adjustments */
+@media (max-width: 991px) {
+  .marqueeTrack {
+    min-height: 130px;
+  }
+
+  .tile {
+    width: 130px;
+    height: 130px;
+  }
+
+  .tile:hover {
+    width: 165px;
+    height: 165px;
+  }
+}

@@ -1,0 +1,345 @@
+.siteHeader {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    /* background-color: var(--color-bkg-01); */
+    animation: var(--animation-bkg);
+    animation-delay: var(--animation-delay-bkg);
+    /* box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05); */
+    box-shadow: none;
+    border-bottom: 1px solid var(--color-white);
+    transition: var(--transition-default);
+}
+
+body:global(.scrolled) .siteHeader {
+    box-shadow: var(--box-shadow-header);
+    transition: var(--transition-default);
+}
+
+.headerContainer {
+    height: 100%;
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    position: absolute;
+}
+
+/* Hidden on Desktop (> 991px) */
+.headerTagsRight {
+  display: none;
+}
+
+/* Desktop Inline Navigation */
+.navbarContainer {
+  display: flex;
+  align-items: center;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 400;
+  font-size: 1rem;
+  position: relative;
+  padding: 0.5rem 0.8rem;
+  display: inline-block;
+  /* transition: opacity 0.2s ease; */
+  transition: var(--transition-default);
+}
+
+.navLink:hover {
+  opacity: 0.95;
+}
+
+.activeLink {
+  font-weight: 700;
+}
+
+.activeLink::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+}
+
+/* Dropdown Header & Chevron */
+.dropdownHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.dropdownTextBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.dropdownToggle {
+  background: transparent;
+  border: none;
+  padding: 0.25rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.chevron {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  /* transition: transform 0.25s ease; */
+  transition: var(--transition-default);
+  margin-top: -3px;
+}
+
+.chevronOpen {
+  transform: rotate(-135deg);
+  margin-top: 3px;
+}
+
+/* Desktop Subnavigation Dropdown (> 991px) */
+@media (min-width: 991px) {
+  .subNavList {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    min-width: 200px;
+    background-color: var(--color-white);
+    border-radius: 0 0 var(--border-radius-container) var(--border-radius-container);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+    list-style: none;
+    padding: 0.5rem 0;
+    margin: 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    /* transition:
+      opacity 0.22s ease,
+      transform 0.22s ease,
+      visibility 0.22s ease; */
+    transition: var(--transition-default);
+    z-index: 1010;
+  }
+
+  /* Invisible hover bridge so moving cursor from Projects to dropdown doesn't close it */
+  .subNavList::before {
+    content: '';
+    position: absolute;
+    top: -0.75rem;
+    left: 0;
+    width: 100%;
+    height: 0.75rem;
+  }
+
+  .hasDropdown:hover .subNavList,
+  .hasDropdown:focus-within .subNavList,
+  .subNavOpen {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .subNavLink {
+    display: block;
+    padding: 0.6rem 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    font-size: 0.95rem;
+    font-weight: 400;
+    white-space: nowrap;
+    background-color: transparent;
+    /* transition: background-color 0.2s ease, padding-left 0.2s ease; */
+    transition: var(--transition-default);
+  }
+
+  .subNavLink:hover {
+    /* background-color: rgba(0, 0, 0, 0.04); */
+    background-color: var(--color-bkg-02);
+    padding-left: 1.5rem;
+  }
+
+  .activeSubLink {
+    font-weight: 700;
+    /* background-color: rgba(0, 0, 0, 0.05); */
+    background-color: var(--color-bkg-02);
+  }
+}
+
+/* Mobile & Tablet Navigation (<= 991px) */
+@media (max-width: 991px) {
+  .headerTagsRight {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    z-index: 1005; /* Keeps X button clickable above the open drawer */
+  }
+
+  .mobileTrigger {
+    background: transparent;
+    border: none;
+    padding: 0.5rem;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .hamburgerLine {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: currentColor;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.2s ease;
+  }
+
+  .lineTopOpen {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .lineMidOpen {
+    opacity: 0;
+  }
+
+  .lineBotOpen {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* Slide-In Drawer from Top-Right */
+  .navbarContainer {
+    position: fixed;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    top: 0;
+    right: 0;
+    width: min(320px, 85vw);
+    height: 100vh;
+    background-color: var(--color-white);
+    box-shadow: -6px 0 28px rgba(0, 0, 0, 0.14);
+    padding: 5.5rem 2rem 2rem;
+    z-index: 1002;
+    overflow-y: auto;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition:
+      transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1),
+      visibility 0.35s ease;
+  }
+
+  .navOpen {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .navList {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    width: 100%;
+  }
+
+  .navItem {
+    width: 100%;
+  }
+
+  .navLink {
+    font-size: 1.2rem;
+    width: 100%;
+  }
+
+  .dropdownHeader {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .dropdownHeader .navLink {
+    width: auto;
+  }
+
+  .dropdownToggle {
+    padding: 0.5rem 0.75rem;
+  }
+
+  /* Mobile Inline Submenu */
+  .subNavList {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 1rem;
+    border-left: 2px solid rgba(0, 0, 0, 0.12);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition:
+      max-height 0.3s ease,
+      opacity 0.25s ease,
+      margin-top 0.25s ease;
+  }
+
+  .subNavOpen {
+    max-height: 300px;
+    opacity: 1;
+    margin-top: 0.5rem;
+  }
+
+  .subNavItem {
+    margin: 0.5rem 0;
+  }
+
+  .subNavLink {
+    display: block;
+    padding: 0.35rem 0;
+    text-decoration: none;
+    color: inherit;
+    font-size: 1.05rem;
+    opacity: 0.85;
+  }
+
+  .activeSubLink {
+    font-weight: 700;
+    opacity: 1;
+  }
+
+  .mobileBackdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1001;
+  }
+}
