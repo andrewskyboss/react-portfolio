@@ -3,7 +3,7 @@ export const bottomHotels = [
     {
         title: "Crown Quarter hotel",
         description: "A 4 Star Family Run Hotel in Galway.",
-        imgSrc: "./src/images/qqh-01.webp",
+        imgSrc: "images/qqh-01.webp",
         alt: "Crown Quarter hotel image",
         buttons: [
             { text: "Explore Hotel", url: "https://www.crownquarter.com", className: "btn btn-primary" },
@@ -13,7 +13,7 @@ export const bottomHotels = [
     {
         title: "Riverside Park Hotel",
         description: "Luxury Accommodation in the Heart Of Wexford",
-        imgSrc: "./src/images/riverside-park-hotel-exterior-2019.jpg",
+        imgSrc: "images/riverside-park-hotel-exterior-2019.jpg",
         alt: "Riverside Park Hotel image",
         buttons: [
             { text: "Visit Hotel Website", url: "https://www.riversideparkhotel.com", className: "btn btn-primary" },
@@ -23,7 +23,7 @@ export const bottomHotels = [
     {
         title: "Claregalway Hotel",
         description: "A 4 Star Family Run Hotel in Galway.",
-        imgSrc: "./src/images/Claregalway-Hotel-BiaCo-Terrace.webp",
+        imgSrc: "images/Claregalway-Hotel-BiaCo-Terrace.webp",
         alt: "Claregalway Hotel terrace",
         buttons: [
             { text: "Explore Hotel", url: "https://www.claregalwayhotel.ie", className: "btn btn-primary" },
@@ -33,7 +33,7 @@ export const bottomHotels = [
     {
         title: "The Abbeyleix Manor Hotel",
         description: "A family run hotel",
-        imgSrc: "./src/images/abbeyleix-manor-hotel.webp",
+        imgSrc: "images/abbeyleix-manor-hotel.webp",
         alt: "The Abbeyleix Manor Hotel image",
         buttons: [
             { text: "Visit Hotel Website", url: "https://www.abbeyleixmanorhotel.com", className: "btn btn-primary" },
@@ -43,7 +43,7 @@ export const bottomHotels = [
     {
         title: "The Grand Hotel Swansea",
         description: "Located in the heart of Swansea City Centre",
-        imgSrc: "./src/images/Bedroom-Image-Grand-Hotel.jpg",
+        imgSrc: "images/Bedroom-Image-Grand-Hotel.jpg",
         alt: "The Grand Hotel Swansea image",
         buttons: [
             { text: "Visit Hotel Website", url: "https://www.thegrandhotelswansea.co.uk", className: "btn btn-primary" },

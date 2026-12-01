@@ -15,7 +15,7 @@ export const projectOverviewBlock = {
     },
     rightColumn: {
         image: {
-            src: '/src/images/img-01.jpg',
+            src: 'images/img-01.jpg',
             alt: 'Booking flow interface preview'
         },
         buttons: [
@@ -25,7 +25,7 @@ export const projectOverviewBlock = {
 };
 
 export const architectureHighlightsBlock = {
-    backgroundImage: '/src/images/img-01.jpg',
+    backgroundImage: 'images/img-01.jpg',
     overlayColor: 'rgba(15, 23, 42, 0.75)',
     reverseOnMobile: true,
     leftColumn: {

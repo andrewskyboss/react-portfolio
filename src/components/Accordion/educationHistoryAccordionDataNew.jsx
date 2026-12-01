@@ -60,7 +60,7 @@ export const educationHistoryAccordionDataNew = [
 
         // Image option (Matches `item.image` in your Accordion.jsx)
         image: {
-            src: './src/images/code-institute.jpeg',
+            src: 'images/code-institute.jpeg',
             alt: "Access Group Hospitality Booking Interface Preview"
         },
 
@@ -152,7 +152,7 @@ export const educationHistoryAccordionDataNew = [
 
         // Image option (Matches `item.image` in your Accordion.jsx)
         image: {
-            src: './src/images/multimedia-design.jpeg',
+            src: 'images/multimedia-design.jpeg',
             alt: "Technological University of the Shannon codding image"
         },
 
@@ -232,7 +232,7 @@ export const educationHistoryAccordionDataNew = [
 
         // Image option (Matches `item.image` in your Accordion.jsx)
         image: {
-            src: './src/images/business-studies.jpeg',
+            src: 'images/business-studies.jpeg',
             alt: "Limerick and Clare Education and Training Boards image"
         },
 
@@ -312,7 +312,7 @@ export const educationHistoryAccordionDataNew = [
 
         // Image option (Matches `item.image` in your Accordion.jsx)
         image: {
-            src: './src/images/knot-img.jpeg',
+            src: 'images/knot-img.jpeg',
             alt: "Textiles Technology image"
         },
 
@@ -392,7 +392,7 @@ export const educationHistoryAccordionDataNew = [
 
         // Image option (Matches `item.image` in your Accordion.jsx)
         image: {
-            src: './src/images/bachelor-ktu.jpeg',
+            src: 'images/bachelor-ktu.jpeg',
             alt: "Textiles Technology image"
         },
 

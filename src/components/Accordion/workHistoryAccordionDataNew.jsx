@@ -64,7 +64,7 @@ export const workHistoryAccordionDataNew = [
 
         // Image option (Matches `item.image` in your Accordion.jsx)
         image: {
-            src: './src/images/access-work.jpeg',
+            src: 'images/access-work.jpeg',
             alt: "Access Group Hospitality Booking Interface Preview"
         },
 
@@ -126,7 +126,7 @@ export const workHistoryAccordionDataNew = [
         ],
 
         image: {
-            src: './src/images/shr-group.jpeg',
+            src: 'images/shr-group.jpeg',
             alt: "SHR Group Windsurfer CRS Interface"
         },
 
@@ -166,7 +166,7 @@ export const workHistoryAccordionDataNew = [
         ],
 
         image: {
-            src: './src/images/avvio-work.jpeg',
+            src: 'images/avvio-work.jpeg',
             alt: "Avvio / Revmac Luxury Hotel Web Design Showcase"
         },
 

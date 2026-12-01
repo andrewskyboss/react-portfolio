@@ -67,7 +67,7 @@ function Home() {
             <ScrollShowcaseSlider
                 topRow={topHotels}
                 bottomRow={bottomHotels}
-                backgroundImage='./src/images/gnh-01.jpg'
+                backgroundImage='images/gnh-01.jpg'
             />
         </section>
         <section className="container-fluid section-module">

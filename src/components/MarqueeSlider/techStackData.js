@@ -1,7 +1,7 @@
 export const techStackItems = [
     {
         id: 'keefer',
-        image: '../src/images/Home-02.jpg',
+        image: 'images/Home-02.jpg',
         alt: 'The Keefer House Hotel image',
         title: 'The Keefer House Hotel',
         description: 'BE redesign.',
@@ -9,7 +9,7 @@ export const techStackItems = [
     },
     {
         id: 'dakota',
-        image: '../src/images/bkg-img-02.jpg',
+        image: 'images/bkg-img-02.jpg',
         alt: 'Dakota Hotels image',
         title: 'Dakota Hotels',
         description: 'Website redesign.',
@@ -17,7 +17,7 @@ export const techStackItems = [
     },
     {
         id: 'riverside',
-        image: '../src/images/riverside-park-hotel-exterior-2019.jpg',
+        image: 'images/riverside-park-hotel-exterior-2019.jpg',
         alt: 'The Riverside Park Hotel website title image',
         title: 'Riverside Park Hotel',
         description: 'Website redesign.',
@@ -25,7 +25,7 @@ export const techStackItems = [
     },
     {
         id: 'hardiman',
-        image: '../src/images/hardiman-01.jpg',
+        image: 'images/hardiman-01.jpg',
         alt: 'The Hardiman Hotel title image',
         title: 'The Hardiman',
         description: 'Website redesign.',
@@ -33,7 +33,7 @@ export const techStackItems = [
     },
     {
         id: 'TMR',
-        image: '../src/images/tmh-01.jpg',
+        image: 'images/tmh-01.jpg',
         alt: 'TMR Hotel Collection website title image',
         title: 'TMR Hotel Collection',
         description: 'Website redesign.',
@@ -41,7 +41,7 @@ export const techStackItems = [
     },
     {
         id: 'choicehg',
-        image: '../src/images/choice-01.jpg',
+        image: 'images/choice-01.jpg',
         alt: 'Choice Hotel Group image',
         title: 'Choice Hotel Group',
         description: 'Website redesign.',
@@ -49,7 +49,7 @@ export const techStackItems = [
     },
     {
         id: 'dowerhouse',
-        image: '../src/images/dhh-exterior.webp',
+        image: 'images/dhh-exterior.webp',
         alt: 'The Dower House Hotel image',
         title: 'The Dower House Hotel',
         description: 'Website redesign.',
@@ -57,7 +57,7 @@ export const techStackItems = [
     },
     {
         id: 'adrift',
-        image: '../src/images/adrift-01.jpg',
+        image: 'images/adrift-01.jpg',
         alt: 'Adrift Hospitality Group image',
         title: 'Adrift Hospitality Group',
         description: 'BE redesign.',
@@ -65,7 +65,7 @@ export const techStackItems = [
     },
     {
         id: 'TSOGO',
-        image: '../src/images/tsogo-01.jpg',
+        image: 'images/tsogo-01.jpg',
         alt: 'TSOGO SUN Group image',
         title: 'TSOGO SUN Group',
         description: 'BE redesign.',
@@ -73,7 +73,7 @@ export const techStackItems = [
     },
     {
         id: 'newporthg',
-        image: '../src/images/newport-01.jpg',
+        image: 'images/newport-01.jpg',
         alt: 'Newport Hotel Group image',
         title: 'Newport Hotel Group',
         description: 'BE redesign.',
@@ -81,7 +81,7 @@ export const techStackItems = [
     },
     {
         id: 'lensfield',
-        image: '../src/images/exterior-005.jpg',
+        image: 'images/exterior-005.jpg',
         alt: 'The Lensfield Hotel image',
         title: 'The Lensfield Hotel',
         description: 'Website redesign.',
@@ -93,7 +93,7 @@ export const techStackItems = [
 export const choiceHotelsItems = [
     {
         id: 'keefer',
-        image: '../src/images/Home-02.jpg',
+        image: 'images/Home-02.jpg',
         alt: 'The Keefer House Hotel image',
         title: 'The Keefer House Hotel',
         description: 'BE redesign.',
@@ -101,7 +101,7 @@ export const choiceHotelsItems = [
     },
     {
         id: 'dakota',
-        image: '../src/images/bkg-img-02.jpg',
+        image: 'images/bkg-img-02.jpg',
         alt: 'Dakota Hotels image',
         title: 'Dakota Hotels',
         description: 'Website redesign.',
@@ -109,7 +109,7 @@ export const choiceHotelsItems = [
     },
     {
         id: 'riverside',
-        image: '../src/images/riverside-park-hotel-exterior-2019.jpg',
+        image: 'images/riverside-park-hotel-exterior-2019.jpg',
         alt: 'The Riverside Park Hotel website title image',
         title: 'Riverside Park Hotel',
         description: 'Website redesign.',
@@ -117,7 +117,7 @@ export const choiceHotelsItems = [
     },
     {
         id: 'hardiman',
-        image: '../src/images/hardiman-01.jpg',
+        image: 'images/hardiman-01.jpg',
         alt: 'The Hardiman Hotel title image',
         title: 'The Hardiman',
         description: 'Website redesign.',
@@ -125,7 +125,7 @@ export const choiceHotelsItems = [
     },
     {
         id: 'lensfield',
-        image: '../src/images/exterior-005.jpg',
+        image: 'images/exterior-005.jpg',
         alt: 'The Lensfield Hotel image',
         title: 'The Lensfield Hotel',
         description: 'Website redesign.',

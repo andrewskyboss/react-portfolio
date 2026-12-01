@@ -1,6 +1,6 @@
 export const slidesData = [
     {
-        image: './src/images/choice-01.jpg',
+        image: 'images/choice-01.jpg',
         alt: 'Choice Hotel Group title image',
         title: 'Choice Hotel Group',
         subtitle: 'Website redesign',
@@ -8,7 +8,7 @@ export const slidesData = [
         linkTitle: 'Go to Choice Hotel Group website',
     },
     {
-        image: './src/images/gnh-01.jpg',
+        image: 'images/gnh-01.jpg',
         alt: 'GNH & Resorts title image',
         title: 'GNH & Resorts',
         subtitle: 'Website redesign',
@@ -16,7 +16,7 @@ export const slidesData = [
         linkTitle: 'Go to GNH & Resorts website',
     },
     {
-        image: './src/images/revanista-01.jpg',
+        image: 'images/revanista-01.jpg',
         alt: 'Revanista Website title image',
         title: 'Revanista',
         subtitle: 'Website redesign',
@@ -24,7 +24,7 @@ export const slidesData = [
         linkTitle: 'Revanista Website',
     },
     {
-        image: './src/images/hardiman-01.jpg',
+        image: 'images/hardiman-01.jpg',
         alt: 'The Hardiman Hotel title image',
         title: 'The Hardiman',
         subtitle: 'Website redesign',
@@ -32,7 +32,7 @@ export const slidesData = [
         linkTitle: 'Go to The Hardiman Hotel website',
     },
     {
-        image: './src/images/exterior-005.jpg',
+        image: 'images/exterior-005.jpg',
         alt: 'The Lensfield Hotel website title image',
         title: 'The Lensfield Hotel',
         subtitle: 'Website redesign',
@@ -40,7 +40,7 @@ export const slidesData = [
         linkTitle: 'Go to The Lensfield Hotel website',
     },
     {
-        image: './src/images/riverside-park-hotel-exterior-2019.jpg',
+        image: 'images/riverside-park-hotel-exterior-2019.jpg',
         alt: 'The Riverside Park Hotel website title image',
         title: 'The Riverside Park Hotel',
         subtitle: 'Website redesign',
@@ -48,7 +48,7 @@ export const slidesData = [
         linkTitle: 'Go to The Riverside Park Hotel website',
     },
     {
-        image: './src/images/tmh-01.jpg',
+        image: 'images/tmh-01.jpg',
         alt: 'TMR Hotel Collection website title image',
         title: 'TMR Hotel Collection',
         subtitle: 'Website redesign',

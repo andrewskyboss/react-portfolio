@@ -3,11 +3,11 @@ export const uiComparisonItems = [
     {
         id: 'booking-flow',
         beforeImage: {
-            src: '../src/images/hotels.png',
+            src: 'images/hotels.png',
             alt: 'Legacy booking interface before redesign'
         },
         afterImage: {
-            src: '../src/images/coffee.png',
+            src: 'images/coffee.png',
             alt: 'Updated booking interface after redesign'
         },
         beforeLabel: 'Before',
@@ -17,11 +17,11 @@ export const uiComparisonItems = [
     {
         id: 'landing-audit',
         beforeImage: {
-            src: '../src/images/pubs.png',
+            src: 'images/pubs.png',
             alt: 'Initial layout draft'
         },
         afterImage: {
-            src: '../src/images/procurement.png',
+            src: 'images/procurement.png',
             alt: 'Refined layout version'
         },
         beforeLabel: 'Before',
@@ -31,11 +31,11 @@ export const uiComparisonItems = [
     {
         id: 'landing-audit',
         beforeImage: {
-            src: '../src/images/choice-home-original.jpg',
+            src: 'images/choice-home-original.jpg',
             alt: 'Initial layout draft'
         },
         afterImage: {
-            src: '../src/images/choice-home.jpg',
+            src: 'images/choice-home.jpg',
             alt: 'Refined layout version'
         },
         beforeLabel: 'Before',

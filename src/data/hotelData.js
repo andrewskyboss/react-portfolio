@@ -3,20 +3,20 @@
 export const hotelShowcaseData = [
     {
         href: "/projects/project-two",
-        imgSrc: "./src/images/adrift-01.jpg",
+        imgSrc: "images/adrift-01.jpg",
         title: "Adrift Hospitality Group",
         altText: "Adrift Hospitality Group booking interface",
         openInNewTab: false
     },
     {
         href: "https://www.newporthotelgroup.com/",
-        imgSrc: "./src/images/newport-01.jpg",
+        imgSrc: "images/newport-01.jpg",
         title: "Newport Hotel Group",
         altText: "Newport Hotel Group BE websites"
     },
     {
         href: "https://www.tsogosun.com/hotel/",
-        imgSrc: "./src/images/tsogo-01.jpg",
+        imgSrc: "images/tsogo-01.jpg",
         title: "TSOGO SUN Group",
         altText: "TSOGO SUN South Africa's Leading Casino, Hotel & Entertainment Group"
     }
@@ -29,10 +29,10 @@ export const hotelCardsData = [
         position: "left",
         linkUrl: "https://booking.ligula.se/ibe/default.aspx?hgID=1676&brandID=3606",
         images: [
-            { src: "./src/images/ligula-01.jpg", alt: "Ligula Hospitality Group image" },
-            { src: "./src/images/ligula-02.jpg", alt: "Ligula Hospitality Group image" },
-            { src: "./src/images/ligula-03.jpg", alt: "Ligula Hospitality Group image" },
-            { src: "./src/images/ligula-04.jpg", alt: "Ligula Hospitality Group image" }
+            { src: "images/ligula-01.jpg", alt: "Ligula Hospitality Group image" },
+            { src: "images/ligula-02.jpg", alt: "Ligula Hospitality Group image" },
+            { src: "images/ligula-03.jpg", alt: "Ligula Hospitality Group image" },
+            { src: "images/ligula-04.jpg", alt: "Ligula Hospitality Group image" }
         ],
         heading: "Case Study of multi-brand booking engine redesign",
         description: "A complete UX/UI transformation of Ligula Hospitality Group's booking engine - streamlining reservation flows across diverse hotel brands.",
@@ -47,10 +47,10 @@ export const hotelCardsData = [
         position: "right",
         linkUrl: "https://booking.gothiatowers.com/ibe/index.aspx?propertyid=17452&adults=1&childAges=",
         images: [
-            { src: "./src/images/gothia-01.jpg", alt: "Gothia Towers image" },
-            { src: "./src/images/gothia-02.jpg", alt: "Gothia Towers image" },
-            { src: "./src/images/gothia-03.jpg", alt: "Gothia Towers image" },
-            { src: "./src/images/gothia-04.jpg", alt: "Gothia Towers image" }
+            { src: "images/gothia-01.jpg", alt: "Gothia Towers image" },
+            { src: "images/gothia-02.jpg", alt: "Gothia Towers image" },
+            { src: "images/gothia-03.jpg", alt: "Gothia Towers image" },
+            { src: "images/gothia-04.jpg", alt: "Gothia Towers image" }
         ],
         heading: "Case Study of dual-tier booking platform overhaul",
         description: "A targeted UX redesign tailored for Gothia Towers and the 5-star Upper House - delivering a refined, intuitive reservation journey.",
@@ -65,10 +65,10 @@ export const hotelCardsData = [
         position: "left",
         linkUrl: "https://www.theaddresscollective.com",
         images: [
-            { src: "./src/images/address-collective.webp", alt: "The Address Collective Group image" },
-            { src: "./src/images/address-collective-03.jpg", alt: "The Address Collective Group image" },
-            { src: "./src/images/address-collective-01.jpg", alt: "The Address Collective Group image" },
-            { src: "./src/images/address-collective-02.jpg", alt: "The Address Collective Group image" }
+            { src: "images/address-collective.webp", alt: "The Address Collective Group image" },
+            { src: "images/address-collective-03.jpg", alt: "The Address Collective Group image" },
+            { src: "images/address-collective-01.jpg", alt: "The Address Collective Group image" },
+            { src: "images/address-collective-02.jpg", alt: "The Address Collective Group image" }
         ],
         heading: "Case Study of multi-brand booking engine redesign",
         description: "A complete UX/UI transformation of The Address Collective Group's booking engine - streamlining reservation flows across diverse hotel brands.",
@@ -83,10 +83,10 @@ export const hotelCardsData = [
         position: "right",
         linkUrl: "https://pitlochryhotels.com",
         images: [
-            { src: "./src/images/pitchlory.jpg", alt: "Pitlochry Hotels Group image" },
-            { src: "./src/images/pitchlory-02.jpg", alt: "Pitlochry Hotels Group image" },
-            { src: "./src/images/pitchlory-01.jpg", alt: "Pitlochry Hotels Group image" },
-            { src: "./src/images/pitchlory-03.jpg", alt: "Pitlochry Hotels Group image" }
+            { src: "images/pitchlory.jpg", alt: "Pitlochry Hotels Group image" },
+            { src: "images/pitchlory-02.jpg", alt: "Pitlochry Hotels Group image" },
+            { src: "images/pitchlory-01.jpg", alt: "Pitlochry Hotels Group image" },
+            { src: "images/pitchlory-03.jpg", alt: "Pitlochry Hotels Group image" }
         ],
         heading: "Case Study of dual-tier booking platform overhaul",
         description: "A targeted UX redesign tailored for Pitlochry Hotels - delivering a refined, intuitive reservation journey.",

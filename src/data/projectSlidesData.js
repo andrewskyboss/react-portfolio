@@ -1,6 +1,6 @@
 export const customProjectSlides = [
     {
-        image: './src/images/choice-01.jpg',
+        image: 'images/choice-01.jpg',
         alt: 'Choice Hotel Group title image',
         title: 'Choice Hotel Group',
         subtitle: 'Website redesign',
@@ -9,7 +9,7 @@ export const customProjectSlides = [
         buttonText: 'View on GitHub',
     },
     {
-        image: './src/images/hardiman-01.jpg',
+        image: 'images/hardiman-01.jpg',
         alt: 'The Hardiman Hotel title image',
         title: 'The Hardiman',
         subtitle: 'Website redesign',
@@ -18,7 +18,7 @@ export const customProjectSlides = [
         buttonText: 'Live Preview',
     },
     {
-        image: './src/images/gnh-01.jpg',
+        image: 'images/gnh-01.jpg',
         alt: 'GNH & Resorts title image',
         title: 'GNH & Resorts',
         subtitle: 'Website redesign',
@@ -26,7 +26,7 @@ export const customProjectSlides = [
         linkTitle: 'Go to GNH & Resorts website',
     },
     {
-        image: './src/images/revanista-01.jpg',
+        image: 'images/revanista-01.jpg',
         alt: 'Revanista Website title image',
         title: 'Revanista',
         subtitle: 'Website redesign',
@@ -34,7 +34,7 @@ export const customProjectSlides = [
         linkTitle: 'Revanista Website',
     },
     {
-        image: './src/images/exterior-005.jpg',
+        image: 'images/exterior-005.jpg',
         alt: 'The Lensfield Hotel website title image',
         title: 'The Lensfield Hotel',
         subtitle: 'Website redesign',
@@ -42,7 +42,7 @@ export const customProjectSlides = [
         linkTitle: 'Go to The Lensfield Hotel website',
     },
     {
-        image: './src/images/riverside-park-hotel-exterior-2019.jpg',
+        image: 'images/riverside-park-hotel-exterior-2019.jpg',
         alt: 'The Riverside Park Hotel website title image',
         title: 'The Riverside Park Hotel',
         subtitle: 'Website redesign',
@@ -53,37 +53,37 @@ export const customProjectSlides = [
 
 export const colorCodingSlides = [
     {
-        image: '../src/images/brand-default.png',
+        image: 'images/brand-default.png',
         alt: 'Choice Hotel Group navigation main page image',
         // title: 'Choice Hotel Group default brand color',
         subtitle: 'Choice Hotel Group default brand color',
     },
     {
-        image: '../src/images/hotels.png',
+        image: 'images/hotels.png',
         alt: 'Choice Hotel Group navigation hotels page image',
         // title: 'Choice Hotel Group hotels brand color',
         subtitle: 'Choice Hotel Group hotels brand color',
     },
     {
-        image: '../src/images/franchise.png',
+        image: 'images/franchise.png',
         alt: 'Choice Hotel Group navigation franchise page image',
         // title: '',
         subtitle: 'Choice Hotel Group Franchise brand color',
     },
     {
-        image: '../src/images/pubs.png',
+        image: 'images/pubs.png',
         alt: 'Choice Hotel Group navigation pubs page image',
         // title: 'Choice Hotel Group Pubs brand color',
         subtitle: 'Choice Hotel Group Pubs brand color',
     },
     {
-        image: '../src/images/procurement.png',
+        image: 'images/procurement.png',
         alt: 'Choice Hotel Group navigation procurement page image',
         // title: '',
         subtitle: 'Choice Hotel Group Procurement brand color',
     },
     {
-        image: '../src/images/coffee.png',
+        image: 'images/coffee.png',
         alt: 'Choice Hotel Group navigation coffee page image',
         // title: '',
         subtitle: 'Choice Hotel Group Coffee brand color',

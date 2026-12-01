@@ -5,7 +5,7 @@ export const bookingRedesignJourney = [
         stepNumber: 1,
         kicker: 'Step 1',
         thumbnail: {
-            src: './src/images/home-01.png',
+            src: 'images/home-01.png',
             alt: 'Booking Engine Homepage'
         },
         caption: 'Booking Engine Homepage',
@@ -17,17 +17,17 @@ export const bookingRedesignJourney = [
         ],
         modalImages: [
             {
-                src: './src/images/home-01-01.png',
+                src: 'images/home-01-01.png',
                 alt: 'Date selection view',
                 caption: 'Date selection view with the calendar panel expanded so guests can pick check-in and check-out dates clearly.'
             },
             {
-                src: './src/images/home-01-02.png',
+                src: 'images/home-01-02.png',
                 alt: 'Promotional code panel expanded',
                 caption: 'Promotional code panel expanded to let guests enter offer codes directly at the start of their search.'
             },
             {
-                src: './src/images/home-01-03.png',
+                src: 'images/home-01-03.png',
                 alt: 'My Bookings panel expanded',
                 caption: '"My Bookings" panel expanded so returning guests can jump straight to managing or looking up a reservation.'
             }
@@ -50,7 +50,7 @@ export const bookingRedesignJourney = [
         offsetY: '4rem',
         kicker: 'Step 2',
         thumbnail: {
-            src: './src/images/cart-page-01.png',
+            src: 'images/cart-page-01.png',
             alt: 'Cart page'
         },
         caption: 'Cart page',
@@ -61,17 +61,17 @@ export const bookingRedesignJourney = [
             'Reservation cart states showing how the booking flow handles an empty selection, displays an added room, and supports editing cart items before moving to checkout.',
         modalImages: [
             {
-                src: './src/images/cart-page-01.png',
+                src: 'images/cart-page-01.png',
                 alt: 'Empty cart view',
                 caption: 'Empty cart state clearly communicating that no rooms or items have been added yet and guiding the guest back to room selection.'
             },
             {
-                src: './src/images/cart-page-03.png',
+                src: 'images/cart-page-03.png',
                 alt: 'Cart view displaying the selected room',
                 caption: 'Cart view displaying the selected room and stay details so guests can review what is in their reservation before proceeding.'
             },
             {
-                src: './src/images/cart-page-04.png',
+                src: 'images/cart-page-04.png',
                 alt: 'Cart editing state',
                 caption: 'Cart editing state allowing guests to adjust or update room/selection details cleanly before continuing.'
             }
@@ -85,7 +85,7 @@ export const bookingRedesignJourney = [
         stepNumber: 3,
         kicker: 'Step 3',
         thumbnail: {
-            src: './src/images/checkout-01.png',
+            src: 'images/checkout-01.png',
             alt: 'Checkout Lookup page'
         },
         caption: 'Checkout - Guest & Lookup Panels',
@@ -95,17 +95,17 @@ export const bookingRedesignJourney = [
             'Early checkout screens focused on clear header orientation, optional guest preferences/notes, and quick access to reservation lookup panels during the booking process.',
         modalImages: [
             {
-                src: './src/images/checkout-01.png',
+                src: 'images/checkout-01.png',
                 alt: 'Top section of the checkout view',
                 caption: 'Top section of the checkout flow establishing clear step context and reservation details.'
             },
             {
-                src: './src/images/checkout-02.png',
+                src: 'images/checkout-02.png',
                 alt: 'Opened "Safe for Later" view',
                 caption: 'Expanded panel for saving or noting details during checkout without cluttering the main form.'
             },
             {
-                src: './src/images/checkout-03.png',
+                src: 'images/checkout-03.png',
                 alt: 'Opened "Search My Bookings" Panel',
                 caption: 'Expanded lookup panel allowing guests to find an existing booking directly from the checkout screen.'
             }
@@ -135,7 +135,7 @@ export const bookingRedesignJourney = [
         stepNumber: 4,
         kicker: 'Step 4',
         thumbnail: {
-            src: './src/images/checkout-simple-02.png',
+            src: 'images/checkout-simple-02.png',
             alt: 'Checkout — Payment Details view'
         },
         caption: 'Checkout — Payment Details',
@@ -145,17 +145,17 @@ export const bookingRedesignJourney = [
             'The final payment stage on the checkout page, structured so guests can review totals and enter payment details cleanly with clear visual hierarchy.',
         modalImages: [
             {
-                src: './src/images/checkout-simple-02.png',
+                src: 'images/checkout-simple-02.png',
                 alt: 'Payment section view',
                 caption: 'Payment section on the checkout page showing the structured fields and summary cues needed to complete the reservation with confidence.'
             },
             {
-                src: './src/images/checkout-simple-03.png',
+                src: 'images/checkout-simple-03.png',
                 alt: 'Payment section view',
                 caption: 'Payment section on the checkout page'
             },
             {
-                src: './src/images/checkout-simple-04.png',
+                src: 'images/checkout-simple-04.png',
                 alt: 'Payment section view',
                 caption: 'Payment section on the checkout page.'
             }
@@ -170,7 +170,7 @@ export const bookingRedesignJourney = [
         // cardVariant: 'elevated',
         kicker: 'Step 5',
         thumbnail: {
-            src: './src/images/confirmation-02.png',
+            src: 'images/confirmation-02.png',
             alt: 'Booking Summary'
         },
         caption: 'Booking Summary / Confirmation',
@@ -180,17 +180,17 @@ export const bookingRedesignJourney = [
             'Clear confirmation and overview of the selected stay, dates, pricing, and guest details so everything is easy to verify at a glance.',
         modalImages: [
             {
-                src: './src/images/confirmation-02.png',
+                src: 'images/confirmation-02.png',
                 alt: 'Booking summary view',
                 caption: 'Booking summary view presenting the full reservation breakdown in a scannable layout before or after confirmation.'
             },
             {
-                src: './src/images/confirmation-04.png',
+                src: 'images/confirmation-04.png',
                 alt: 'Booking summary edit view',
                 caption: 'Booking summary view page.'
             },
             {
-                src: './src/images/confirmation-05.png',
+                src: 'images/confirmation-05.png',
                 alt: 'Booking summary payment edit view',
                 caption: 'Booking summary view page.'
             }
@@ -205,7 +205,7 @@ export const bookingRedesignJourney = [
         // cardVariant: 'elevated',
         kicker: 'Step 6',
         thumbnail: {
-            src: './src/images/home-01-08.png',
+            src: 'images/home-01-08.png',
             alt: 'Guest Portal Login'
         },
         caption: 'Guest Portal Login',
@@ -215,17 +215,17 @@ export const bookingRedesignJourney = [
             'Authenticated access screen allowing returning guests to sign in to the portal to manage existing reservations and update their personal details.',
         modalImages: [
             {
-                src: './src/images/home-01-08.png',
+                src: 'images/home-01-08.png',
                 alt: 'Portal login interface view',
                 caption: 'Portal login interface styled in Ashore Hotel’s visual language, giving guests a clear entry point to sign in and manage bookings or profile information.'
             },
             // {
-            //     src: './src/images/home-01-08.png',
+            //     src: 'images/home-01-08.png',
             //     alt: 'Booking summary edit view',
             //     caption: 'Booking summary view page.'
             // },
             {
-                src: './src/images/home-01-08.png',
+                src: 'images/home-01-08.png',
                 alt: 'Portal login interface view',
                 caption: 'Portal login interface styled in Ashore Hotel’s visual language, giving guests a clear entry point to sign in and manage bookings or profile information.'
             }

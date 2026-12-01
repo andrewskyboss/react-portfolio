@@ -1,6 +1,6 @@
 export const caseOneDataOne = {
     // Optional: whole-component background image
-    // backgroundImage: '/src/images/choice-01.jpg',
+    // backgroundImage: 'images/choice-01.jpg',
     // overlayColor: 'rgba(15, 23, 42, 0.72)',
 
     rightColumn: {
@@ -31,7 +31,7 @@ export const caseOneDataOne = {
 
     leftColumn: {
         // Per-column background image option
-        backgroundImage: '/src/images/choice-01.jpg',
+        backgroundImage: 'images/choice-01.jpg',
         // overlayColor: 'rgba(10, 10, 10, 0.6)',
         subtitle: 'Case Study',
         title: 'Choice Hotel Group (formerly Elevate Hotel Group)',
@@ -50,7 +50,7 @@ export const caseOneDataOne = {
 
 export const caseOneDataTwo = {
     // Optional: whole-component background image
-    // backgroundImage: '/src/images/choice-01.jpg',
+    // backgroundImage: 'images/choice-01.jpg',
     // overlayColor: 'rgba(15, 23, 42, 0.72)',
 
     leftColumn: {
@@ -65,7 +65,7 @@ export const caseOneDataTwo = {
 
     rightColumn: {
         // Per-column background image option
-        // backgroundImage: '/src/images/choice-01.jpg',
+        // backgroundImage: 'images/choice-01.jpg',
         // overlayColor: 'rgba(10, 10, 10, 0.6)',
         // subtitle: 'Case Study',
         title: '3. Visual Progression Captions',
@@ -84,7 +84,7 @@ export const caseOneDataTwo = {
 
 export const caseTwoDataOne = {
     // Optional: whole-component background image
-    // backgroundImage: '/src/images/choice-01.jpg',
+    // backgroundImage: 'images/choice-01.jpg',
     // overlayColor: 'rgba(15, 23, 42, 0.72)',
 
     rightColumn: {
@@ -115,7 +115,7 @@ export const caseTwoDataOne = {
 
     leftColumn: {
         // Per-column background image option
-        backgroundImage: '/src/images/adrift-01.jpg',
+        backgroundImage: 'images/adrift-01.jpg',
         // overlayColor: 'rgba(0, 0, 0, 0.2)',
         subtitle: 'Case Study',
         title: ' Adrift Hospitality Group — Booking Engine Design & Frontend',
@@ -134,7 +134,7 @@ export const caseTwoDataOne = {
 
 export const caseTwoDataTwo = {
     // Optional: whole-component background image
-    // backgroundImage: '/src/images/choice-01.jpg',
+    // backgroundImage: 'images/choice-01.jpg',
     // overlayColor: 'rgba(15, 23, 42, 0.72)',
 
     leftColumn: {
@@ -149,7 +149,7 @@ export const caseTwoDataTwo = {
 
     rightColumn: {
         // Per-column background image option
-        // backgroundImage: '/src/images/choice-01.jpg',
+        // backgroundImage: 'images/choice-01.jpg',
         // overlayColor: 'rgba(10, 10, 10, 0.6)',
         // subtitle: 'Case Study',
         title: '3. Presenting the Booking Journey Component on the Page',
@@ -169,7 +169,7 @@ export const caseTwoDataTwo = {
 
 export const caseTwoDataTree = {
     // Optional: whole-component background image
-    // backgroundImage: '/src/images/choice-01.jpg',
+    // backgroundImage: 'images/choice-01.jpg',
     // overlayColor: 'rgba(15, 23, 42, 0.72)',
 
     leftColumn: {
@@ -200,7 +200,7 @@ export const caseTwoDataTree = {
 
     rightColumn: {
         // Per-column background image option
-        backgroundImage: '/src/images/adrift-01.jpg',
+        backgroundImage: 'images/adrift-01.jpg',
         // overlayColor: 'rgba(0, 0, 0, 0.2)',
         // subtitle: 'Case Study',
         // title: ' Adrift Hospitality Group — Booking Engine Design & Frontend',

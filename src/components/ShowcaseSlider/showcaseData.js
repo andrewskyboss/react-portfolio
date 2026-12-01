@@ -2,7 +2,7 @@
 export const fiveHotelsGroup = [
     {
         id: 'hotel-1',
-        image: './src/images/walter-raleigh.webp',
+        image: 'images/walter-raleigh.webp',
         title: 'The Walter Raleigh Hotel',
         description: 'Full website & booking flow redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -12,7 +12,7 @@ export const fiveHotelsGroup = [
     },
     {
         id: 'hotel-2',
-        image: './src/images/woodstock.jpg',
+        image: 'images/woodstock.jpg',
         title: 'Hotel Woodstock',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -23,7 +23,7 @@ export const fiveHotelsGroup = [
     },
     {
         id: 'hotel-3',
-        image: './src/images/Shoreline_Aerial-1-scaled.jpg',
+        image: 'images/Shoreline_Aerial-1-scaled.jpg',
         title: 'Shoreline Hotel',
         description: 'Custom mobile-first website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -33,7 +33,7 @@ export const fiveHotelsGroup = [
     },
     {
         id: 'hotel-4',
-        image: './src/images/house-hotel.webp',
+        image: 'images/house-hotel.webp',
         title: 'The House Hotel ',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -43,7 +43,7 @@ export const fiveHotelsGroup = [
     },
     {
         id: 'hotel-5',
-        image: './src/images/hardiman-01.jpg',
+        image: 'images/hardiman-01.jpg',
         title: 'The Hardiman',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -57,7 +57,7 @@ export const fiveHotelsGroup = [
 export const eightPartnerLogos = [
     {
         id: 'partner-1',
-        image: './src/images/gnh-01.jpg',
+        image: 'images/gnh-01.jpg',
         isLogo: false,
         title: 'Choice Hotel Group',
         description: 'Corporate multi-property hospitality website.',
@@ -66,7 +66,7 @@ export const eightPartnerLogos = [
     },
     {
         id: 'partner-2',
-        image: './src/images/choice-logo.svg',
+        image: 'images/choice-logo.svg',
         isLogo: true,
         title: 'Great National Hotels',
         description: 'Group booking portal and property templates.'
@@ -77,7 +77,7 @@ export const eightPartnerLogos = [
 export const adriftHotelsGroup = [
     {
         id: 'hotel-1a',
-        image: './src/images/AshoreHotelFrontjpeg.avif',
+        image: 'images/AshoreHotelFrontjpeg.avif',
         title: 'Ashore Hotel in Seaside',
         description: 'Full booking flow redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -87,7 +87,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-2a',
-        image: './src/images/adrift-01.jpg',
+        image: 'images/adrift-01.jpg',
         title: 'Adrift Hotel & Spa',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -98,7 +98,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-3a',
-        image: './src/images/bowline.avif',
+        image: 'images/bowline.avif',
         title: 'Bowline Hotel',
         description: 'Custom mobile-first website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -108,7 +108,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-4a',
-        image: './src/images/boardwalk.avif',
+        image: 'images/boardwalk.avif',
         title: 'Boardwalk Cottages',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -118,7 +118,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-5a',
-        image: './src/images/inn-at-discovery-coast.jpg',
+        image: 'images/inn-at-discovery-coast.jpg',
         title: 'Inn at Discovery Coast',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -128,7 +128,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-6a',
-        image: './src/images/inn-at-arch-cape.jpg',
+        image: 'images/inn-at-arch-cape.jpg',
         title: 'The Inn at Arch Cape',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -138,7 +138,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-7a',
-        image: './src/images/shelburne-hotel.jpg',
+        image: 'images/shelburne-hotel.jpg',
         title: 'Shelburne Hotel',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -148,7 +148,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-8a',
-        image: './src/images/manzanita.jpg',
+        image: 'images/manzanita.jpg',
         title: 'Inn at Manzanita',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
@@ -158,7 +158,7 @@ export const adriftHotelsGroup = [
     },
     {
         id: 'hotel-9a',
-        image: './src/images/Spindrift.jpg',
+        image: 'images/Spindrift.jpg',
         title: 'The Spinn',
         description: 'Full website redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
