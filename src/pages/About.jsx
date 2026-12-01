@@ -6,52 +6,18 @@ import { workHistoryAccordionDataNew } from "../components/Accordion/workHistory
 import TwoColumnTextBlock from "../components/TwoColumnTextBlock/TwoColumnTextBlock"
 import "../css/About.css"
 
-const PORTFOLIO_URL = 'https://andrewskyboss.github.io/react-portfolio';
+import { PORTFOLIO_URL, personSchema } from '../data/personSchema';
 
-const aboutPageSchema = {
+const aboutSchema = {
     '@context': 'https://schema.org',
     '@graph': [
+        personSchema,
         {
             '@type': 'AboutPage',
             '@id': `${PORTFOLIO_URL}/#about`,
             url: `${PORTFOLIO_URL}/#/about`,
-            name: 'About | Andrej Cybovskij (Andrew Cybossky) — UX/UI & Product Designer',
-            description:
-                'Background and multidisciplinary experience of Andrej Cybovskij (Andrew Cybossky): UX/UI design, React frontend engineering, 300+ hospitality websites, garment patternmaking, and technical textiles.',
-            about: {
-                '@id': `${PORTFOLIO_URL}/#andrej-cybovskij`,
-            },
-        },
-        {
-            '@type': 'Person',
-            '@id': `${PORTFOLIO_URL}/#andrej-cybovskij`,
-            name: 'Andrej Cybovskij',
-            alternateName: [
-                'Andrew Cybossky',
-                'Andrej Cybovskij (Andrew Cybossky)',
-            ],
-            jobTitle: 'UX/UI Designer, Web Designer & Frontend Developer',
-            address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'Shannon',
-                addressRegion: 'County Clare',
-                addressCountry: 'Ireland',
-            },
-            knowsAbout: [
-                'UX/UI Design',
-                'Web Design',
-                'Frontend Development',
-                'React',
-                'TypeScript',
-                'Figma',
-                'Design Systems',
-                'Hospitality Booking Engine UX',
-                'Technical Textiles',
-                'Garment Patternmaking',
-            ],
-            sameAs: [
-                'https://github.com/andrewskyboss',
-            ],
+            name: 'About | Andrej Cybovskij (Andrew Cybossky) — UX/UI & Frontend Designer',
+            about: { '@id': personSchema['@id'] },
         },
     ],
 };
@@ -64,7 +30,7 @@ function About() {
             description="Learn about Andrej Cybovskij (Andrew Cybossky) — UX/UI Designer, Web Designer & Frontend Developer in Ireland. 300+ live hospitality sites shipped, paired with React engineering, design systems, and technical textile precision."
             path="/about"
             pageImage="images/tsogo-01.jpg"
-            schema={aboutPageSchema}
+            schema={aboutSchema}
         />
         <div>
             <section className="container-fluid section-module top-section no-animation">

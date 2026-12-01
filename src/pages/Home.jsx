@@ -12,51 +12,18 @@ import { bottomHotels } from "../components/ScrollShowcaseSlider/bottomHotels"
 import SeoMeta from "../components/Seometa/SeoMeta"
 import '../css/Home.css'
 
-const personAndPageSchema = {
+import { PORTFOLIO_URL, personSchema } from '../data/personSchema';
+
+const homeSchema = {
     '@context': 'https://schema.org',
     '@graph': [
-        {
-            '@type': 'Person',
-            '@id': 'https://andrewskyboss.github.io/react-portfolio/#andrej-cybovskij',
-            name: 'Andrej Cybovskij',
-            alternateName: [
-                'Andrew Cybossky',
-                'Andrej Cybovskij (Andrew Cybossky)',
-            ],
-            jobTitle: 'UX/UI Designer, Web Designer & Frontend Developer',
-            description:
-                'UX/UI Designer, Web Designer, and Frontend Developer with 300+ live hospitality websites and booking engine experiences shipped. Combines UX strategy, design systems, React/TypeScript development, and engineering precision.',
-            url: 'https://andrewskyboss.github.io/react-portfolio/',
-            address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'Shannon',
-                addressRegion: 'County Clare',
-                addressCountry: 'Ireland',
-            },
-            knowsAbout: [
-                'UX/UI Design',
-                'Web Design',
-                'Product Design',
-                'Frontend Development',
-                'React',
-                'TypeScript',
-                'Figma',
-                'Design Systems',
-                'Hospitality Booking Engine UX',
-                'Responsive Web Architecture',
-            ],
-            sameAs: [
-                'https://github.com/andrewskyboss',
-            ],
-        },
+        personSchema,
         {
             '@type': 'ProfilePage',
-            '@id': 'https://andrewskyboss.github.io/react-portfolio/#home',
-            url: 'https://andrewskyboss.github.io/react-portfolio/',
+            '@id': `${PORTFOLIO_URL}/#home`,
+            url: `${PORTFOLIO_URL}/`,
             name: 'Home | Andrej Cybovskij (Andrew Cybossky) — UX/UI & Web Designer Portfolio',
-            mainEntity: {
-                '@id': 'https://andrewskyboss.github.io/react-portfolio/#andrej-cybovskij',
-            },
+            mainEntity: { '@id': personSchema['@id'] },
         },
     ],
 };
@@ -69,7 +36,7 @@ function Home() {
             description="Portfolio of Andrej Cybovskij (Andrew Cybossky) — UX/UI Designer, Web Designer, and Frontend Developer. 300+ live hospitality sites & booking engines shipped, combining UX craft, design systems, and React execution."
             path=""
             pageImage="images/gnh-01.jpg"
-            schema={personAndPageSchema}
+            schema={homeSchema}
         />
         <div className="home">
             {/* <section className="container-fluid section-module top-section no-animation">
@@ -93,12 +60,12 @@ function Home() {
             <section className="container-fluid section-module top-section no-animation">
                 <TwoColumnTextBlock
                     contentColClassName="image-bkg"
-                    titleHtml="<h1>UI/UX, Web Designer &amp;<br> Frontend Developer</h1>"
-                    description="Experienced Web Designer & Frontend Developer with a proven track record of architecting, designing, and launching 350+ commercial digital products across diverse complexity tiers..."
+                    titleHtml="<h1>UI/UX, Product Designer &amp;<br> Frontend Developer</h1>"
+                    description="Delivering end-to-end digital experiences—from early product discovery and user flows to scalable design systems and production code. Over a decade of hands-on experience architecting, designing, and shipping 300+ commercial web platforms, booking engines, and multi-tier interfaces."
                     bullets={[
-                        { boldPrefix: "Design Systems & UI:", text: "Building scalable, accessible UI components and design tokens that keep products consistent." },
-                        { boldPrefix: "Frontend Engineering:", text: "Translating complex Figma prototypes into clean, responsive, and performant code." },
-                        { boldPrefix: "User-Centric Process:", text: "Bridging the gap between user research, wireframing, and production-ready applications." }
+                        { boldPrefix: "Product & UX Strategy: ", text: "Translating business goals and user needs into clear user journeys, wireframes, and conversion-focused product architectures." },
+                        { boldPrefix: "Design Systems & UI: ", text: "Building accessible, token-driven component libraries in Figma that keep multi-brand products cohesive and scalable." },
+                        { boldPrefix: "Frontend & AI-Accelerated Execution: ", text: "urning interactive prototypes into clean, responsive, performant code—leveraging modern web stacks and AI-assisted design/dev workflows to ship faster without sacrificing craft." }
                     ]}
                 />
                 {/* <TwoColumnTextBlock
