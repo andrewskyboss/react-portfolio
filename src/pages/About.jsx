@@ -36,8 +36,8 @@ function About() {
             <section className="container-fluid section-module top-section no-animation">
                 <TwoColumnTextBlock
                     contentColClassName="image-bkg"
-                    titleHtml="<h1>Abaut Me</h1>"
-                    description="Experienced Web Designer & Frontend Developer with a proven track record of architecting, designing, and launching 350+ commercial digital products across diverse complexity tiers..."
+                    titleHtml="<h1>About Me</h1>"
+                    description="I’m a UX/UI Designer, Frontend Developer, and Product-minded builder who enjoys taking complex problems and turning them into clean, intuitive digital experiences. Over the past decade, I’ve designed, architected, and shipped 300+ commercial web platforms, booking engines, and multi-tier interfaces—working across the full lifecycle from early discovery and wireframing to production code. My path into digital products combines structured engineering logic with visual craft. That background shapes how I work today: I care just as much about system architecture, accessibility, and maintainable code as I do about typography, layout, and user flow. Lately, I actively integrate AI-assisted design and development workflows to prototype faster, validate ideas early, and deliver polished products without friction between design and engineering."
                 />
             </section>
             <section className="container-fluid section-module">
