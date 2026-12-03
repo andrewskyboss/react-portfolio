@@ -6,7 +6,7 @@ import styles from './Header.module.css';
 
 export default function Header({
     firstName = 'Andrew',
-    lastName = 'Cybosskiy',
+    lastName = 'Cybossky',
     links = navLinks,
     customNav = null
 }) {
