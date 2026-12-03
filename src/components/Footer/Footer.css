@@ -9,11 +9,11 @@ footer {
 	padding-left: 0!important;
 	padding-right: 0!important;
     height: 316px;
-	color: var(--color-white);
-	--section-title-color: #ffffff;
+	color: var(--color-brand-4);
+	--section-title-color: var(--color-brand-4);
 }
 footer p {
-	color: var(--color-white);
+	color: var(--color-brand-4);
 }
 .social-links-container {
 	margin-top: 20px;
@@ -28,7 +28,7 @@ footer p {
 	margin-right: 20px!important;
 }
 .social-links-container ul li a {
-	color: var(--color-white);
+	color: var(--color-brand-4);
 }
 .social-links-container ul li a:hover {
 	color: var(--color-brand-2);
@@ -94,5 +94,7 @@ footer .section-title p {
 	font-size: calc(var(--size-body) - 2px);
 	letter-spacing: 0.12rem;
 	margin-bottom: 0;
+	text-transform: uppercase;
+	font-weight: 700;
 }
 

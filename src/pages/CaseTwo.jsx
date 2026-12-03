@@ -92,7 +92,7 @@ function CaseTwo() {
                     steps={bookingRedesignJourney}
                     columnsDesktop={2}
                     mobileLayout="slider" // Switch to "stack" for a vertical 1 -> 2 -> 3 -> 4 column on mobile
-                    backgroundImage="./src/images/grid-bkg-01.svg"
+                    backgroundImage="images/grid-bkg-01.svg"
                     // overlayColor="rgba(15, 23, 42, 0.52)"
                     backgroundGraphic={
                         <svg viewBox="0 0 1440 400" preserveAspectRatio="none">

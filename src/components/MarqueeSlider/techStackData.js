@@ -104,6 +104,14 @@ export const techStackItems = [
         url: 'https://www.adaremanor.com/'
     },
     {
+        id: 'revanista',
+        image: 'images/revanista-01.jpg',
+        alt: 'Revanista Website title image',
+        title: 'Revanista',
+        description: 'Website design and dev.',
+        url: 'https://www.revanista.com'
+    },
+    {
         id: 'lensfield',
         image: 'images/exterior-005.jpg',
         alt: 'The Lensfield Hotel image',
