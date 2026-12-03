@@ -12,13 +12,13 @@ export const topHotels = [
         ]
     },
     {
-        title: "The Dower House Hotel",
-        description: "An Elegant Country House Hotel in Lincolnshire.",
-        imgSrc: "images/dhh-exterior.webp",
-        alt: "The Dower House Hotel exterior",
+        title: "Lady Gregory Hotel",
+        description: "Leisure Club & Beauty Rooms in Gort.",
+        imgSrc: "images/lady-gregory-hotel.webp",
+        alt: "Lady Gregory Hotel, Leisure Club & Beauty Rooms exterior",
         buttons: [
-            { text: "View Hotel Website", url: "https://www.dowerhousehotel.co.uk", className: "btn btn-primary" },
-            { text: "Booking Engine", url: "https://reservations.dowerhousehotel.co.uk/", className: "btn btn-secondary" }
+            { text: "View Hotel Website", url: "https://www.ladygregoryhotel.ie", className: "btn btn-primary" },
+            { text: "Booking Engine", url: "https://secure.ladygregoryhotel.ie/convert/site/Lady%20Gregory%20Hotel/en/index.php", className: "btn btn-secondary" }
         ]
     },
     {

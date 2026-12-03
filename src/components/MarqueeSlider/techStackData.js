@@ -80,6 +80,30 @@ export const techStackItems = [
         url: 'https://www.newporthotelgroup.com/'
     },
     {
+        id: 'arlington',
+        image: 'images/Arlington-hotel.webp',
+        alt: 'The Arlington Hotel title image',
+        title: 'The Arlington Hotel',
+        description: 'Booking engine redesign.',
+        url: 'https://secure.arlington.ie/convert/site/Arlington%20Hotel/en/index.php'
+    },
+    {
+        id: 'LF',
+        image: 'images/LF-Exterior.jpg',
+        alt: 'the Louis Fitzgerald Hotel title image',
+        title: 'The Louis Fitzgerald Hotel',
+        description: 'Booking engine redesign.',
+        url: 'https://secure.louisfitzgeraldhotel.com/convert/site/The%20Louis%20Fitzgerald%20Hotel/en/index.php'
+    },
+    {
+        id: 'adaremanor',
+        image: 'images/exterior-aerial-view-007.jpg',
+        alt: 'Adare Manor Hotel title image',
+        title: 'Adare Manor resort',
+        description: 'Booking engine redesign.',
+        url: 'https://www.adaremanor.com/'
+    },
+    {
         id: 'lensfield',
         image: 'images/exterior-005.jpg',
         alt: 'The Lensfield Hotel image',

@@ -4,7 +4,7 @@ import styles from './HeroSliderNew.module.css';
 // Default slides (e.g., your portfolio pages)
 const defaultSlides = [
     {
-        image: './src/images/choice-01.jpg',
+        image: 'images/choice-01.jpg',
         alt: 'Choice Hotel Group title image',
         title: 'Choice Hotel Group',
         subtitle: 'Website redesign',

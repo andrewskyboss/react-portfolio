@@ -50,7 +50,7 @@ function CaseTwo() {
             </section> */}
             <section className='container-fluid section-module top-section no-animation'>
                 <SectionTitle
-                    title="ADRIFT HOSPITALITY"
+                    title="Adrift Hospitality"
                     subtitle="Booking Engine Design & Frontend Project"
                 />
                 <TwoColumnContentBlock

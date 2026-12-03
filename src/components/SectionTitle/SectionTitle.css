@@ -1,4 +1,5 @@
 .section-title {
+	color: var(--section-title-color, var(--color-brand-3));
 	display: flex;
 	flex-direction: column;
 	justify-content: center;

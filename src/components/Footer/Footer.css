@@ -9,6 +9,11 @@ footer {
 	padding-left: 0!important;
 	padding-right: 0!important;
     height: 316px;
+	color: var(--color-white);
+	--section-title-color: #ffffff;
+}
+footer p {
+	color: var(--color-white);
 }
 .social-links-container {
 	margin-top: 20px;
@@ -72,7 +77,7 @@ footer {
 }
 .footer-menu-row .footer-menu ul li a.menuitem-link {
 	padding: 20px;
-	color: #2D325A;
+	color: var(--color-white);
 	transition: var(--transition-default);
 }
 .footer-menu-row .footer-menu ul li a.menuitem-link:hover {
@@ -80,3 +85,14 @@ footer {
 	background-color: var(--color-brand-4);
 	transition: var(--transition-default);
 }
+
+footer .section-title {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+footer .section-title p {
+	font-size: calc(var(--size-body) - 2px);
+	letter-spacing: 0.12rem;
+	margin-bottom: 0;
+}
+

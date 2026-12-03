@@ -1,11 +1,18 @@
 import './Footer.css';
 import MarqueeSlider from '../MarqueeSlider/MarqueeSlider';
 import { techStackItems } from '../MarqueeSlider/techStackData';
+import SectionTitle from '../SectionTitle/SectionTitle';
 
 function Footer() {
     return (
         <footer className="container-fluid">
             <div className="row footer-container">
+                <SectionTitle
+                    // title="Live UI/UX Showcase"
+                    // subtitle="My projects showcase"
+                    description="Selected Hospitality Projects"
+                    secondaryDescription=""
+                />
                 <MarqueeSlider
                     items={techStackItems}
                     direction="left"

@@ -2,7 +2,7 @@
 
 export const hotelShowcaseData = [
     {
-        href: "/projects/project-two",
+        href: "#/projects/project-two",
         imgSrc: "images/adrift-01.jpg",
         title: "Adrift Hospitality Group",
         altText: "Adrift Hospitality Group booking interface",

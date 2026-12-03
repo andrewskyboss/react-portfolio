@@ -1,6 +1,8 @@
 
 import { hotelShowcaseData, hotelCardsData } from "../data/hotelData"
-import HeroSlider from "../components/HeroSlider/HeroSlider"
+// import HeroSlider from "../components/HeroSlider/HeroSlider"
+import HeroSliderNew from "../components/HeroSliderNew/HeroSliderNew"
+import { slidesData } from "../data/slidesData"
 import SectionTitle from "../components/SectionTitle/SectionTitle"
 // import FigmaEmbed from "../components/FigmaEmbed/FigmaEmbed"
 import ImageShowcase from "../components/ImageShowcase/ImageShowcase"
@@ -120,11 +122,12 @@ function Home() {
                     subtitle="Websites, BE in Action"
                     description="A collection of custom booking engine interfaces designed to optimize the reservation flow, increase direct bookings, and deliver frictionless user journeys across all screen sizes. Each solution focuses on intuitive navigation, accessible UI components, and high-performance design."
                     secondaryDescription="Select any example below to explore the live, fully functional booking interface."
-                    linkText="Choice (Elevate) Hotel Group redesign"
-                    linkHref="https://www.choicehotelgroup.ie"
-                    linkTitle="Choice (Elevate) Hotel Group redesign"
+                // linkText="Choice (Elevate) Hotel Group redesign"
+                // linkHref="https://www.choicehotelgroup.ie"
+                // linkTitle="Choice (Elevate) Hotel Group redesign"
                 />
-                <HeroSlider></HeroSlider>
+                {/* <HeroSlider></HeroSlider> */}
+                <HeroSliderNew slides={slidesData}></HeroSliderNew>
             </section>
             {/* <section className="container-fluid section-module">
                 <SectionTitle
