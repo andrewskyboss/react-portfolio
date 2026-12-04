@@ -1,11 +1,13 @@
 
-import { hotelShowcaseData, hotelCardsData } from "../data/hotelData"
+import { hotelCardsData } from "../data/hotelData"
 // import HeroSlider from "../components/HeroSlider/HeroSlider"
 import HeroSliderNew from "../components/HeroSliderNew/HeroSliderNew"
 import { slidesData } from "../data/slidesData"
 import SectionTitle from "../components/SectionTitle/SectionTitle"
 // import FigmaEmbed from "../components/FigmaEmbed/FigmaEmbed"
-import ImageShowcase from "../components/ImageShowcase/ImageShowcase"
+// import ImageShowcase from "../components/ImageShowcase/ImageShowcase"
+import ShowcaseHoverGrid from "../components/ShowcaseHoverGrid/ShowcaseHoverGrid"
+import { showcaseHoverItems } from "../components/ShowcaseHoverGrid/showcaseHoverGridData"
 import CardGridSlider from "../components/CardGridSlider/CardGridSlider"
 import TwoColumnTextBlock from "../components/TwoColumnTextBlock/TwoColumnTextBlock"
 import ScrollShowcaseSlider from "../components/ScrollShowcaseSlider/ScrollShowcaseSlider"
@@ -41,24 +43,6 @@ function Home() {
             schema={homeSchema}
         />
         <div className="home">
-            {/* <section className="container-fluid section-module top-section no-animation">
-                <div>
-                    <div className="col-lg-6 col-sm-12 main-content-text-home">
-                        <h1>UI/UX, Web Designer & <br></br>Frontend Developer</h1>
-                    </div>
-                    <div className="col-lg-6 col-sm-12 main-content-text-home image-bkg">
-                        <p>
-                            Experienced Web Designer & Frontend Developer with a proven track record of architecting, designing, and launching 350+ commercial digital products across diverse complexity tiers. Certified in Full-Stack Software Development and Multimedia Programming & Design (Code Institute), I combine systems thinking with pixel-perfect UI execution to deliver scalable, user-centric web applications.
-                        </p>
-                        <ul>
-                            <li><b>Design Systems & UI:</b> Building scalable, accessible UI components and design tokens that keep products consistent.</li>
-                            <li><b>Frontend Engineering:</b> Translating complex Figma prototypes into clean, responsive, and performant code.</li>
-                            <li><b>User-Centric Process:</b> Bridging the gap between user research, wireframing, and production-ready applications.</li>
-                        </ul>
-                    </div>
-                </div>
-
-            </section> */}
             <section className="container-fluid section-module top-section no-animation">
                 <TwoColumnTextBlock
                     contentColClassName="image-bkg"
@@ -111,9 +95,14 @@ function Home() {
                     description="A collection of custom booking engine interfaces designed to optimize the reservation flow, increase direct bookings, and deliver frictionless user journeys across all screen sizes. Each solution focuses on intuitive navigation, accessible UI components, and high-performance design."
                     secondaryDescription="Select any example below to explore the live, fully functional booking interface."
                 />
-                <ImageShowcase
+                {/* <ImageShowcase
                     items={hotelShowcaseData}
                     columnsClass="col-lg-4 col-sm-12 mb-4"
+                /> */}
+                <ShowcaseHoverGrid
+                    items={showcaseHoverItems}
+                    openInNewTab={true}
+                    actionButtonClassName="showcase-action-btn"
                 />
             </section>
             <section className="container-fluid section-module section-last">
@@ -129,31 +118,6 @@ function Home() {
                 {/* <HeroSlider></HeroSlider> */}
                 <HeroSliderNew slides={slidesData}></HeroSliderNew>
             </section>
-            {/* <section className="container-fluid section-module">
-                <SectionTitle
-                    title="Figma UI/UX Showcase"
-                    subtitle="Choice (Elevate) Hotel Group redesign"
-                    buttonText='Visit website'
-                    buttonHref='https://www.choicehotelgroup.ie'
-                    buttonClassName='button btn btn-primary'
-                />
-                <FigmaEmbed
-                    embedUrl="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FyMRckWqcI7scF3rgBlpREN%2FPresentation%3Fnode-id%3D3%253A2%26scaling%3Dmin-zoom%26page-id%3D0%253A1%26starting-point-node-id%3D3%253A2"
-                    title="Internal System Updates"
-                    height="90vh"
-                />
-            </section> */}
-            {/* <section className="container-fluid section-module  ">
-                <SectionTitle
-                    title="Internal System Updates: Figma UI/UX Case Studies"
-                    subtitle="New Blocks for Hotel websites"
-                />
-                <FigmaEmbed
-                    embedUrl="https://embed.figma.com/proto/ZSXEJcAzWC539Wr703q072/New-Blocks?node-id=66-616&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share"
-                    title="Internal System Updates"
-                    height="90vh"
-                />
-            </section> */}
         </div>
     </>
 }

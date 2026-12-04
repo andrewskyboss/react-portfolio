@@ -102,17 +102,6 @@ function CaseTwo() {
                     }
                 />
             </section>
-            {/* <section className="container-fluid section-module">
-                <SectionTitle
-                    title="Internal System Updates: Figma UI/UX Case Studies"
-                    subtitle="New Blocks for Hotel websites"
-                />
-                <FigmaEmbed
-                    embedUrl="https://embed.figma.com/proto/ZSXEJcAzWC539Wr703q072/New-Blocks?node-id=66-616&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share"
-                    title="Internal System Updates"
-                    height="90vh"
-                />
-            </section> */}
             <section className='container-fluid section-module section-last'>
                 <SectionTitle
                     title="Adrift Hospitality Group Hotel Portfolio"

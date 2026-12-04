@@ -55,7 +55,7 @@
 	--box-shadow-header: 0px 6px 12px 2px var(--color-gradient-black-15);
 	--box-shadow-block: 1px 1px 10px var(--color-gradient-black-15);
 
-	--box-shadow-main: 4px 10px 21px -10px var(--color-black);
+	--box-shadow-main: 0px 20px 21px -10px var(--color-black);
 	--box-shadow-bkg: 1px 1px 25px -15px var(--color-black);
 	--box-shadow-header: 4px 10px 21px -21px var(--color-black);
 	--box-shadow--container: 0 4px 20px rgba(0, 0, 0, 0.05);

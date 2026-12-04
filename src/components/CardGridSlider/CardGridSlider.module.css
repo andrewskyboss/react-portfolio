@@ -116,12 +116,12 @@
 }
 
 .projectDescription.rightSide {
-	right: 10px;
+	right: -10px;
   border-radius: 0 var(--border-radius-container) var(--border-radius-container) 0;
 	transform: translateX(100%);
 }
 .projectDescription.leftSide {
-	left: 10px;
+	left: -10px;
   border-radius: var(--border-radius-container) 0 0 var(--border-radius-container);
 	transform: translateX(-100%);
 }
@@ -132,6 +132,12 @@
   width: 50%;
   transform: translateX(0);
   transition: var(--transition-default);
+}
+.singleCol:hover .projectDescription.leftSide {
+  left: 10px;
+}
+.singleCol:hover .projectDescription.rightSide {
+  right: 10px;
 }
 
 .projectDescription h4 {

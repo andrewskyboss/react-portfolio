@@ -81,9 +81,15 @@
   right: 0;
 }
 
+:global(#prev:hover),
+:global(#next:hover),
+:global(#prev:active),
+:global(#next:active),
+:global(#prev:focus),
+:global(#next:focus),
 .prevBtn:hover, 
 .nextBtn:hover {
-  color: var(--color-white, #fff);
+  color: var(--color-white);
 } 
 
 .dots {
