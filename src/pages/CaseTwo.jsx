@@ -1,14 +1,9 @@
 import SeoMeta from '../components/Seometa/SeoMeta'
 import '../css/CaseTwo.css'
-// import TwoColumnTextBlock from '../components/TwoColumnTextBlock/TwoColumnTextBlock'
 import SectionTitle from '../components/SectionTitle/SectionTitle'
-// import FigmaEmbed from '../components/FigmaEmbed/FigmaEmbed'
 import TwoColumnContentBlock from '../components/TwoColumnContentBlock/TwoColumnContentBlock'
 import { caseTwoDataOne } from '../components/TwoColumnContentBlock/twoColumnBlocksData'
 import { caseTwoDataTwo } from '../components/TwoColumnContentBlock/twoColumnBlocksData'
-// import { caseTwoDataTree } from '../components/TwoColumnContentBlock/twoColumnBlocksData'
-// import BeforeAfterSlider from '../components/BeforeAfterSlider/BeforeAfterSlider'
-// import { uiComparisonItems } from '../components/BeforeAfterSlider/beforeAfterData'
 import ShowcaseSlider from '../components/ShowcaseSlider/ShowcaseSlider'
 import { adriftHotelsGroup } from '../components/ShowcaseSlider/showcaseData'
 import VisualJourneyBoard from '../components/VisualJourneyBoard/VisualJourneyBoard'
@@ -41,13 +36,6 @@ function CaseTwo() {
             schema={caseTwoSchema}
         />
         <div className="caseTwo">
-            {/* <section className="container-fluid section-module top-section no-animation">
-                <TwoColumnTextBlock
-                    contentColClassName="image-bkg"
-                    titleHtml="<h1>Case Two</h1>"
-                    description="Experienced Web Designer & Frontend Developer with a proven track record of architecting, designing, and launching 350+ commercial digital products across diverse complexity tiers..."
-                />
-            </section> */}
             <section className='container-fluid section-module top-section no-animation'>
                 <SectionTitle
                     title="Adrift Hospitality"
@@ -64,27 +52,12 @@ function CaseTwo() {
                     reverseOnMobile={false}
                 />
             </section>
-            {/* <section className='container-fluid section-module'>
-                <TwoColumnContentBlock
-                    {...caseTwoDataTree}
-                    reverseOnMobile={false}
-                />
-            </section> */}
-            {/* <section className="container-fluid section-module">
-                <SectionTitle
-                    title="Education"
-                    subtitle="Academic Foundation & Technical Certifications"
-                />
-            </section> */}
             <section className='container-fluid section-module'>
                 <SectionTitle
                     title="Booking Journey Design"
                     subtitle=""
                     description='Interactive breakdown of the booking steps designed and implemented for the Windsurfer (ex-SHR) flow, highlighting key user touchpoints and UI transitions along the way.'
                 />
-                {/* <BeforeAfterSlider
-                    {...uiComparisonItems[2]}
-                /> */}
                 <VisualJourneyBoard
                     subheading="Booking Journey Design"
                     heading="A step-by-step look at the reservation and post-booking flow for Ashore Hotel on the Windsurfer (ex-SHR Group) booking engine, styled around the property’s brand identity and interactive panels."
@@ -104,9 +77,9 @@ function CaseTwo() {
             </section>
             <section className='container-fluid section-module section-last'>
                 <SectionTitle
-                    title="Adrift Hospitality Group Hotel Portfolio"
+                    title="Adrift Hospitality Group: Multi-Property Portfolio"
                     // subtitle=""
-                    description='A showcase of five properties within the Adrift Hospitality Group network, where I worked as a web designer and frontend developer - including custom booking engine UI design for selected hotels alongside their group-level presentation'
+                    description='A showcase of properties across the Adrift Hospitality Group network, where I served as web designer and frontend developer. My work covered the group-level web presentation alongside custom booking engine UI designs for nine individual hotels in the collection.'
                 />
                 <ShowcaseSlider
                     items={adriftHotelsGroup}

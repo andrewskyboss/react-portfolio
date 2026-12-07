@@ -79,9 +79,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-1a',
         image: 'images/AshoreHotelFrontjpeg.avif',
         title: 'Ashore Hotel in Seaside',
-        description: 'Full booking flow redesign.',
+        description: 'Custom Booking Engine UI.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=16865&brandID=3428',
         target: '_blank'
     },
@@ -89,10 +89,10 @@ export const adriftHotelsGroup = [
         id: 'hotel-2a',
         image: 'images/adrift-01.jpg',
         title: 'Adrift Hotel & Spa',
-        description: 'Full website redesign.',
+        description: 'Booking Engine Redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
         // to: '/projects/project-one',
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=16861&brandID=3648',
         target: '_blank'
     },
@@ -100,9 +100,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-3a',
         image: 'images/bowline.avif',
         title: 'Bowline Hotel',
-        description: 'Custom mobile-first website redesign.',
+        description: 'Custom Booking Engine UI.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://booking.bowlinehotel.com/ibe/index.aspx?propertyID=16674&brandID=3427',
         target: '_blank'
     },
@@ -110,9 +110,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-4a',
         image: 'images/boardwalk.avif',
         title: 'Boardwalk Cottages',
-        description: 'Full website redesign.',
+        description: 'Booking Engine Redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=16863&brandID=3425',
         target: '_blank'
     },
@@ -120,9 +120,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-5a',
         image: 'images/inn-at-discovery-coast.jpg',
         title: 'Inn at Discovery Coast',
-        description: 'Full website redesign.',
+        description: 'Custom Booking Engine UI.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=16861&brandID=3764',
         target: '_blank'
     },
@@ -130,9 +130,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-6a',
         image: 'images/inn-at-arch-cape.jpg',
         title: 'The Inn at Arch Cape',
-        description: 'Full website redesign.',
+        description: 'Booking Engine Redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://via.eviivo.com/InnatArchCape97102?&checkin=&checkout=&adult=&child=',
         target: '_blank'
     },
@@ -140,9 +140,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-7a',
         image: 'images/shelburne-hotel.jpg',
         title: 'Shelburne Hotel',
-        description: 'Full website redesign.',
+        description: 'Custom Booking Engine UI.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=16864&brandID=3432',
         target: '_blank'
     },
@@ -150,9 +150,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-8a',
         image: 'images/manzanita.jpg',
         title: 'Inn at Manzanita',
-        description: 'Full website redesign.',
+        description: 'Booking Engine Redesign.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=18186',
         target: '_blank'
     },
@@ -160,9 +160,9 @@ export const adriftHotelsGroup = [
         id: 'hotel-9a',
         image: 'images/Spindrift.jpg',
         title: 'The Spinn',
-        description: 'Full website redesign.',
+        description: 'Custom Booking Engine UI.',
         aspectRatio: '4 / 4', // Taller than 16 / 10 for better photo presence
-        extraText: 'View Live Site →',
+        extraText: 'View Booking Engine →',
         href: 'https://res.windsurfercrs.com/ibe/index.aspx?propertyID=18186',
         target: '_blank'
     }
