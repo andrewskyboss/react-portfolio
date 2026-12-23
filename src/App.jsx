@@ -8,6 +8,7 @@ import About from './pages/About'
 import Contact from './pages/Contact'
 import CaseOne from './pages/CaseOne';
 import CaseTwo from './pages/CaseTwo';
+import CaseThree from './pages/CaseThree';
 import { Routes, Route } from 'react-router-dom'
 import Header from './components/Header/Header';
 // import NavBar from './components/NavBar/NavBar'
@@ -18,6 +19,7 @@ import ScrollAnimator from './components/ScrollAnimator';
 import Test from './pages/Test';
 import ThankYou from './pages/ThankYou';
 import NotFound from './pages/NotFound';
+import ParticleOverlay from './components/ChristmasSnow/ChristmasSnow'
 
 function App() {
 
@@ -28,6 +30,19 @@ function App() {
       <ScrollAnimator />
       <Header />
 
+      <div className="app-shell">
+        <ParticleOverlay
+          shape="snowflakes"
+          color="gold"
+          count={65}
+          minSize={8}
+          maxSize={34}
+          speed="slow"
+          seed="global-site"
+          style={{ position: 'fixed', zIndex: 900 }}
+        />
+      </div>
+
       <main className='main-content'>
         <Routes>
           <Route path='/' element={<Home />}></Route>
@@ -36,6 +51,7 @@ function App() {
           {/* <Route path="/projects" element={<Projects />} /> */}
           <Route path="/projects/project-one" element={<CaseOne />} />
           <Route path="/projects/project-two" element={<CaseTwo />} />
+          <Route path="/projects/project-three" element={<CaseThree />} />
           {/* <Route path='/caseone' element={<CaseOne />}></Route>
           <Route path='/casetwo' element={<CaseTwo />}></Route> */}
           <Route path='/test' element={<Test />}></Route>

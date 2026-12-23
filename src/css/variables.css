@@ -32,7 +32,7 @@
 
 	--border-radius-default: 0px;
 	--border-radius-button: 2px;
-	--border-radius-container: 12px;
+	--border-radius-container: 2px; /*12*/
 
 	--border-brand-1: 1px solid var(--color-brand-1);
 	--border-brand-2: 1px solid var(--color-brand-2);

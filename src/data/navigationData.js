@@ -8,6 +8,7 @@ export const navLinks = [
         children: [
             { id: 'project-one', label: 'Project One', path: '/projects/project-one' },
             { id: 'project-two', label: 'Project Two', path: '/projects/project-two' }
+            // { id: 'project-three', label: 'Project Three', path: '/projects/project-three' }
         ]
     },
     { id: 'contact', label: 'Contact', path: '/contact' }
